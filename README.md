@@ -88,6 +88,20 @@ Every dataset includes a free 5-row live preview on its product page and ships a
 | [Substack Posts Exporter](https://public-data-tools-store.ibrahimates146.workers.dev/product/substack-posts-exporter) | $7 | Exports the public post archive of any Substack publication, including custom domains. |
 | [Hacker News Exporter](https://public-data-tools-store.ibrahimates146.workers.dev/product/hacker-news-exporter) | $6 | Exports Hacker News stories, comments, front-page lists and monthly "Who is hiring?" job posts. |
 
+## Free Sample Datasets (5 x 100 rows)
+
+Free 100-row samples copied unchanged from five of the full datasets. Each folder contains CSV, JSON and a README with the schema. The same files are attached to the [samples-v1 release](https://github.com/hibrahimates/public-data-tools-catalog/releases/tag/samples-v1) and published on Kaggle.
+
+| Sample | Rows | CSV | JSON | Kaggle | Full dataset |
+| --- | --- | --- | --- | --- | --- |
+| [DeFi Protocols TVL Sample (Top 100)](samples/defi-protocols-tvl-sample/) | 100 | [CSV](samples/defi-protocols-tvl-sample/defi-protocols-tvl-sample.csv) | [JSON](samples/defi-protocols-tvl-sample/defi-protocols-tvl-sample.json) | [Kaggle](https://www.kaggle.com/datasets/ibrahimates146/defi-protocols-tvl-sample) | [defi-protocols-tvl-yields-pack](https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-protocols-tvl-yields-pack) ($49) |
+| [AI Agent and MCP GitHub Repositories Sample (Top 100)](samples/ai-agents-mcp-github-repos-sample/) | 100 | [CSV](samples/ai-agents-mcp-github-repos-sample/ai-agents-mcp-github-repos-sample.csv) | [JSON](samples/ai-agents-mcp-github-repos-sample/ai-agents-mcp-github-repos-sample.json) | [Kaggle](https://www.kaggle.com/datasets/ibrahimates146/ai-agents-mcp-github-repos-sample) | [ai-agents-mcp-github-benchmark-pack](https://public-data-tools-store.ibrahimates146.workers.dev/product/ai-agents-mcp-github-benchmark-pack) ($39) |
+| [Stablecoin Supply and Chain Distribution Sample (Top 100)](samples/stablecoins-supply-sample/) | 100 | [CSV](samples/stablecoins-supply-sample/stablecoins-supply-sample.csv) | [JSON](samples/stablecoins-supply-sample/stablecoins-supply-sample.json) | [Kaggle](https://www.kaggle.com/datasets/ibrahimates146/stablecoins-supply-sample) | [stablecoins-market-supply-chains-pack](https://public-data-tools-store.ibrahimates146.workers.dev/product/stablecoins-market-supply-chains-pack) ($39) |
+| [CISA Known Exploited Vulnerabilities Sample (100 Most Recent)](samples/cisa-kev-vulnerabilities-sample/) | 100 | [CSV](samples/cisa-kev-vulnerabilities-sample/cisa-kev-vulnerabilities-sample.csv) | [JSON](samples/cisa-kev-vulnerabilities-sample/cisa-kev-vulnerabilities-sample.json) | [Kaggle](https://www.kaggle.com/datasets/ibrahimates146/cisa-kev-vulnerabilities-sample) | [cve-recent-critical-vulnerabilities-pack](https://public-data-tools-store.ibrahimates146.workers.dev/product/cve-recent-critical-vulnerabilities-pack) ($59) |
+| [AI and Tech Hiring Sample (100 Open Roles)](samples/ai-tech-hiring-jobs-sample/) | 100 | [CSV](samples/ai-tech-hiring-jobs-sample/ai-tech-hiring-jobs-sample.csv) | [JSON](samples/ai-tech-hiring-jobs-sample/ai-tech-hiring-jobs-sample.json) | [Kaggle](https://www.kaggle.com/datasets/ibrahimates146/ai-tech-hiring-jobs-sample) | [ai-tech-hiring-pack](https://public-data-tools-store.ibrahimates146.workers.dev/product/ai-tech-hiring-pack) ($29) |
+
+All 37 full datasets are included in the [Complete 37-Dataset Vault ($99)](https://public-data-tools-store.ibrahimates146.workers.dev/product/complete-datasets-vault).
+
 ## Quick Connect: Hosted Remote MCP
 
 Add either hosted MCP server to Cursor, Windsurf, or any Streamable HTTP MCP client:

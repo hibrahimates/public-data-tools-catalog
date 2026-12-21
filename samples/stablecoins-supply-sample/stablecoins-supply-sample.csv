@@ -1,0 +1,101 @@
+rank,id,name,symbol,peg_type,peg_mechanism,price_usd,circulating_usd,prev_day_usd,prev_week_usd,prev_month_usd,change_1d_pct,change_7d_pct,change_30d_pct,chain_count,top_chains,gecko_id
+1,1,Tether,USDT,peggedUSD,fiat-backed,0.9993,170018592945.28,170025787727.47,172296463677.23,175137103978.96,-0.0,-1.32,-2.92,131,Tron; Ethereum; BSC; Solana; Arbitrum; Polygon; Plasma; TON,tether
+2,2,USD Coin,USDC,peggedUSD,fiat-backed,0.9999,69294909918.34,69291990590.55,69736362134.72,68803489692.85,0.0,-0.63,0.71,165,Ethereum; Solana; Hyperliquid L1; Base; Arc; Arbitrum; Polygon; BSC,usd-coin
+3,146,Ethena USDe,USDe,peggedUSD,crypto-backed,0.9999,4818009255.48,4741963449.42,4714737860.73,4889637280.26,1.6,2.19,-1.46,34,Ethereum; Ink; Robinhood Chain; Solana; Base; Avalanche; Plasma; Monad,ethena-usde
+4,209,Sky Dollar,USDS,peggedUSD,crypto-backed,1.0,4527590506.31,4454936161.59,4131464717.16,3206619780.2,1.63,9.59,41.2,9,Ethereum; Gnosis; Base; Solana; Arbitrum; OP Mainnet; Unichain; Avalanche,usds
+5,5,Dai,DAI,peggedUSD,crypto-backed,1.0002,3588288091.78,3576227617.74,3587942242.18,3811484015.79,0.34,0.01,-5.86,50,Ethereum; Polygon; BSC; OP Mainnet; Arbitrum; PulseChain; Avalanche; Kaia,dai
+6,250,Ripple USD,RLUSD,peggedUSD,fiat-backed,1.0,3066979422.13,3064279502.53,2935437849.76,2825127056.87,0.09,4.48,8.56,6,Ethereum; XRPL; Base; OP Mainnet; Ink; Unichain,ripple-usd
+7,286,Global Dollar,USDG,peggedUSD,fiat-backed,1.0001,2584882811.93,2584935972.18,2538063583.44,2643115519.82,-0.0,1.84,-2.2,9,X Layer; Robinhood Chain; Ethereum; Solana; Arbitrum; Ink; Hyperliquid L1; Mantle,global-dollar
+8,120,PayPal USD,PYUSD,peggedUSD,fiat-backed,0.9996,2515885553.34,2520924791.2,2484840107.29,2435921594.17,-0.2,1.25,3.28,22,Ethereum; Solana; Stellar; Arbitrum; Flow; Stable; Polygon; X Layer,paypal-usd
+9,262,World Liberty Financial USD,USD1,peggedUSD,fiat-backed,0.9991,1977642089.27,1980673638.08,2075474871.76,2893975443.15,-0.15,-4.71,-31.66,9,BSC; Ethereum; Solana; Aptos; Tron; Mantle; Monad; Plume Mainnet,usd1-wlfi
+10,336,United Stables,U,peggedUSD,crypto-backed,1.0002,1781036153.04,1765532747.6,1693016818.95,1637004415.62,0.88,5.2,8.8,4,BSC; Ethereum; Tron; Robinhood Chain,united-stables
+11,443,Open USD,OUSD,peggedUSD,fiat-backed,1.0005,1525976886.82,1530090884.71,1496102856.4,978877126.73,-0.27,2.0,55.89,4,Tempo; Base; Ethereum; Solana,open-usd
+12,14,USDD,USDD,peggedUSD,crypto-backed,0.9979,1486484963.17,1476680417.76,1457901194.65,1463956863.96,0.66,1.96,1.54,4,Tron; Ethereum; BSC; Bittorrent,usdd
+13,246,Falcon USD,USDf,peggedUSD,crypto-backed,0.9955,1456924815.43,1337382671.76,1411682783.18,1605706722.48,8.94,3.2,-9.27,5,Ethereum; BSC; XRPL EVM; XDC; Base,falcon-finance
+14,347,USDGO,USDGO,peggedUSD,fiat-backed,0.9999,1232403775.95,1232403774.95,1144948104.45,1020583339.42,0.0,7.64,20.75,3,Solana; Morph; Ethereum,usdgo
+15,430,SoFiUSD,SOFID,peggedUSD,fiat-backed,0.9995,714649722.16,711651091.07,712482356.32,376349563.22,0.42,0.3,89.89,5,Solana; Ethereum; Polygon; Tempo; Monad,sofiusd
+16,254,EUR CoinVertible,EURCV,peggedEUR,fiat-backed,1.0661,709972527.85,0.0,0.0,0.0,,,,4,Ethereum; Stellar; XRPL; Solana,societe-generale-forge-eurcv
+17,214,USDX Money USDX,USDX,peggedUSD,crypto-backed,,683442223.63,0.0,0.0,0.0,,,,3,BSC; Arbitrum; Ethereum,usdx-money-usdx
+18,258,A7A5,A7A5,peggedRUB,fiat-backed,,575153349.07,0.0,0.0,0.0,,,,2,Tron; Ethereum,a7a5
+19,195,Usual USD,USD0,peggedUSD,fiat-backed,0.9985,534441866.57,534441863.32,534616403.72,537509080.11,0.0,-0.03,-0.57,2,Ethereum; Arbitrum,usual-usd
+20,50,EURC,EURC,peggedEUR,fiat-backed,1.0666,510925259.8,0.0,0.0,0.0,,,,15,Ethereum; Solana; Base; Arc; Ink; Stellar; Tempo; Avalanche,euro-coin
+21,7,TrueUSD,TUSD,peggedUSD,fiat-backed,0.9991,484043595.64,484043595.64,484043595.64,484043595.64,0.0,0.0,0.0,10,Ethereum; Tron; BSC; Avalanche; Polygon; Arbitrum; Near; Heco,true-usd
+22,406,Polymarket USD,pUSD,peggedUSD,crypto-backed,0.9994,438839019.39,442172724.56,468079018.73,488767204.07,-0.75,-6.25,-10.22,1,Polygon,polymarket-usd
+23,340,Multipli rwaUSDi,rwaUSDi,peggedUSD,crypto-backed,0.9999,410117070.92,410117070.92,424105525.5,573159058.3,0.0,-3.3,-28.45,8,Ethereum; Base; Monad; Arbitrum; Robinhood Chain; X Layer; Pharos; Mantle,multipli-rwausdi
+24,12,Neutrino USD,USDN,peggedUSD,algorithmic,,408891137.1,408891137.24,408891137.95,408891140.81,-0.0,-0.0,-0.0,4,Waves; Ethereum; BSC; Polygon,neutrino
+25,221,Ethena USDtb,USDTB,peggedUSD,fiat-backed,0.9993,337818054.25,337818054.25,350406191.26,344783910.74,0.0,-3.59,-2.02,2,Ethereum; Solana,usdtb
+26,306,Gate USD,GUSD,peggedUSD,fiat-backed,0.9982,319434193.48,319434193.48,319434193.48,319434193.48,0.0,0.0,0.0,1,Ethereum,gusd
+27,118,GHO,GHO,peggedUSD,crypto-backed,0.9995,311970232.17,309823107.77,309402626.45,251113933.39,0.69,0.83,24.23,10,Ethereum; Avalanche; Plasma; Monad; Arbitrum; Mantle; Base; Ink,gho
+28,467,ARQ USDs,USDS,peggedUSD,fiat-backed,,277311920.1,277311920.1,277311920.1,60750261.3,0.0,0.0,356.48,1,Tempo,arq-usds
+29,213,M by M0,M,peggedUSD,fiat-backed,,260877020.21,262949849.69,283657614.36,274816683.38,-0.79,-8.03,-5.07,8,Solana; Ethereum; Monad; Noble; Hyperliquid L1; Arbitrum; OP Mainnet; Plume Mainnet,m-2-wrong
+30,119,First Digital USD,FDUSD,peggedUSD,fiat-backed,0.9979,252989967.67,252989967.67,255084883.72,278234522.78,0.0,-0.82,-9.07,6,Ethereum; BSC; Sui; Solana; Arbitrum; TON,first-digital-usd
+31,354,apxUSD,apxUSD,peggedUSD,crypto-backed,0.9347,241679879.91,241679879.91,241679879.91,241679879.91,0.0,-0.0,-0.0,5,Ethereum; Base; Solana; BSC; Monad,apxusd
+32,153,Binance Peg BUSD,BUSD,peggedUSD,crypto-backed,1.0012,233263056.19,233263056.18,233263037.53,233262990.65,0.0,0.0,0.0,27,BSC; Avalanche; Polygon; ZKsync Era; Astar; Kaia; OP Mainnet; Solana,binance-peg-busd
+33,343,USAT,USAT,peggedUSD,fiat-backed,0.999,214550701.08,214550701.08,214550701.08,189126435.85,0.0,0.0,13.44,1,Ethereum,usa
+34,272,YLDS,YLDS,peggedUSD,fiat-backed,0.9995,200517428.55,203962452.61,194274525.02,410001324.99,-1.69,3.21,-51.09,3,Provenance; Stellar; Tempo,ylds
+35,17,HUSD,HUSD,peggedUSD,fiat-backed,,192313547.98,192313547.98,192313547.98,192313547.98,0.0,0.0,0.0,3,Ethereum; Tron; Solana,husd
+36,110,crvUSD,crvUSD,peggedUSD,crypto-backed,0.9964,186941181.97,186355064.52,185254471.86,197796910.43,0.31,0.91,-5.49,12,Ethereum; Arbitrum; OP Mainnet; Base; Fraxtal; Sonic; Polygon; Gnosis,crvusd
+37,310,Solstice USX,USX,peggedUSD,crypto-backed,0.9993,185129703.16,185129703.16,185428583.41,201091210.12,0.0,-0.16,-7.94,1,Solana,usx
+38,21,flexUSD,FLEXUSD,peggedUSD,crypto-backed,,166350245.33,166350245.33,166350245.33,166350245.33,0.0,0.0,0.0,2,Ethereum; smartBCH,flexusd
+39,328,Mustang Finance,MUST,peggedUSD,crypto-backed,,154387550.28,154387550.28,154384511.47,154370813.77,0.0,0.0,0.01,1,Saga,mustang-finance
+40,220,Avalon USDa,USDA,peggedUSD,crypto-backed,,145559779.41,145559779.41,145559779.41,145559779.41,0.0,0.0,0.0,19,Ethereum; Movement; BSC; Kaia; Berachain; Taiko; Sonic; Sei,usda-2
+41,316,CASH,CASH,peggedUSD,fiat-backed,0.9996,137912913.75,137912914.08,135468483.34,131095116.09,-0.0,1.8,5.2,2,Solana; Hyperliquid L1,cash-4
+42,427,JPYSC,JPYSC,peggedJPY,fiat-backed,0.0062,124573248.14,0.0,0.0,0.0,,,,1,Ethereum,jpysc
+43,219,Astherus,USDF,peggedUSD,crypto-backed,0.9983,122111154.0,122074116.32,119902605.98,116967853.56,0.03,1.84,4.4,1,BSC,astherus-usdf
+44,205,Agora Dollar,AUSD,peggedUSD,fiat-backed,0.9993,120163445.79,117125526.84,165843575.23,167624994.8,2.59,-27.54,-28.31,14,Ethereum; Monad; Immutable zkEVM; Mantle; Polygon; Avalanche; Sui; Solana,agora-dollar
+45,398,Valtorum USD,USDV,peggedUSD,fiat-backed,,99462296.54,99462296.54,99462296.55,99462295.95,-0.0,-0.0,0.0,6,XRPL; BSC; Base; Polygon; Stellar; Tron,valtorum-usdv
+46,315,US Permissionless Dollar,USPD,peggedUSD,crypto-backed,,98934783.09,480271.28,357682.5,320521.32,20499.77,27559.94,30766.83,6,Ethereum; Base; BSC; OP Mainnet; Polygon; Arbitrum,us-permissionless-dollar
+47,271,Avant USD,avUSD,peggedUSD,fiat-backed,0.9995,89025756.23,86367284.12,87698346.88,91187557.79,3.08,1.51,-2.37,2,Avalanche; Monad,avant-usd
+48,466,Squads USD,SQUSD,peggedUSD,fiat-backed,,88304821.94,88728887.85,86863095.58,77235884.79,-0.48,1.66,14.33,1,Solana,squads-usd
+49,497,USD.infra,USD.infra,peggedUSD,fiat-backed,0.9992,86080428.83,86057422.97,85133296.97,0.0,0.03,1.11,,1,Solana,usd-infra
+50,235,Frax USD,FRXUSD,peggedUSD,fiat-backed,1.0002,82637733.21,81830097.32,82068549.21,87854333.58,0.99,0.69,-5.94,33,Ethereum; Fraxtal; Stable; Sonic; OP Mainnet; Solana; Polygon; Base,frax-usd
+51,297,Main Street USD,MSUSD,peggedUSD,crypto-backed,,76597769.13,76567558.84,76476927.95,76144614.71,0.04,0.16,0.6,2,Ethereum; Sonic,main-street-usd
+52,400,Saturn Dollar,USDAT,peggedUSD,crypto-backed,0.9996,75322668.28,74234859.42,70208980.66,94019185.28,1.47,7.28,-19.89,3,Ethereum; Monad; BSC,saturn-dollar
+53,166,Cygnus Finance Global USD,cgUSD,peggedUSD,fiat-backed,0.9736,74242353.04,74242353.04,74242353.01,74242353.01,0.0,0.0,0.0,1,Base,cygnus-finance-global-usd
+54,408,Ondo U.S. Dollar Token,USDon,peggedUSD,fiat-backed,1.0,73829110.97,70995332.95,67732660.31,73848459.72,3.99,9.0,-0.03,2,BSC; Ethereum,ondo-u-s-dollar-token
+55,405,AP USDA,USDA,peggedUSD,fiat-backed,0.8483,73777659.68,73777659.68,73777659.68,73777659.68,0.0,0.0,0.0,1,BSC,usda-3
+56,365,BRLA Digital,BRLA,peggedREAL,fiat-backed,0.1745,72310513.86,0.0,0.0,0.0,,,,4,Celo; Polygon; Gnosis; Moonbeam,brla-digital-brla
+57,22,sUSD,SUSD,peggedUSD,crypto-backed,,69836695.22,69796695.22,52443114.13,52442402.77,0.06,33.17,33.17,5,Ethereum; OP Mainnet; Arbitrum; Fantom; Ontology,nusd
+58,6,Frax,FRAX,peggedUSD,algorithmic,0.9929,68197182.77,68186114.82,68201439.36,76274383.17,0.02,-0.01,-10.59,21,Ethereum; Arbitrum; BSC; Avalanche; OP Mainnet; Fantom; Polygon; Near,frax
+59,373,Sui Dollar,USDSUI,peggedUSD,fiat-backed,1.0006,65826717.88,65676579.91,64956054.7,71423681.48,0.23,1.34,-7.84,1,Sui,usdsui
+60,309,USD.AI,USDai,peggedUSD,crypto-backed,0.9996,65746008.35,65721544.77,130896000.83,158385117.08,0.04,-49.77,-58.49,3,Arbitrum; Plasma; Ethereum,usdai
+61,97,USP Stablecoin,USP,peggedUSD,crypto-backed,,65437888.76,65437888.76,65437888.76,65437888.76,0.0,0.0,0.0,1,Avalanche,usp-stablecoin
+62,503,Crown BRLV,BRLV,peggedREAL,fiat-backed,0.1746,64859195.45,0.0,0.0,0.0,,,,2,Base; Ethereum,crown-brlv
+63,504,Meli Dolar,MUSD,peggedUSD,fiat-backed,,63601000.0,63601000.0,0.0,0.0,0.0,,,1,Ethereum,meli-dolar
+64,298,infiniFi USD,IUSD,peggedUSD,crypto-backed,1.0,60533645.03,62290542.41,63157702.73,72113062.99,-2.82,-4.15,-16.06,3,Ethereum; Monad; Tempo,infinifi-usd
+65,401,Tori trUSD,trUSD,peggedUSD,crypto-backed,0.9982,59889828.19,60478684.91,63074792.78,77313375.66,-0.97,-5.05,-22.54,5,Ethereum; Monad; Arbitrum; Solana; Pharos,tori-trusd
+66,283,Unitas,USDU,peggedUSD,crypto-backed,0.9992,58670296.58,59249198.61,48335980.21,41522388.95,-0.98,21.38,41.3,2,BSC; Solana,usdu
+67,413,SoulPeg USD,SPUSD,peggedUSD,crypto-backed,0.994,56525085.75,56371792.7,55941775.61,54152995.52,0.27,1.04,4.38,1,BSC,soulpeg-usd
+68,79,Lista USD,LISUSD,peggedUSD,crypto-backed,0.9954,54051262.46,54051262.46,73959631.76,73959631.76,0.0,-26.92,-26.92,1,BSC,helio-protocol-hay
+69,296,Cap cUSD,CUSD,peggedUSD,crypto-backed,0.9998,52121834.39,51362995.86,53165684.73,54134800.6,1.48,-1.96,-3.72,3,Ethereum; Tempo; MegaETH,cap-usd
+70,439,USDBridge,USDB,peggedUSD,fiat-backed,,51824929.09,52414242.5,56905249.82,64221355.35,-1.12,-8.93,-19.3,4,Solana; Base; Tempo; Ethereum,usdbridge
+71,15,Dola,DOLA,peggedUSD,crypto-backed,0.9906,51733385.69,51511374.59,52317359.5,54826434.86,0.43,-1.12,-5.64,8,Ethereum; Arbitrum; Base; OP Mainnet; Polygon; BSC; Avalanche; Fantom,dola-usd
+72,407,Unity USD,UUSD,peggedUSD,crypto-backed,0.9991,50250333.07,50050503.3,50050503.3,50050503.3,0.4,0.4,0.4,1,BSC,unity-usd
+73,409,USDKG,USDKG,peggedUSD,fiat-backed,,50000000.0,50000000.0,50000000.0,50000000.0,0.0,0.0,0.0,2,Tron; Ethereum,usdkg
+74,348,Fidelity Digital Dollar,FIDD,peggedUSD,fiat-backed,0.9998,49808802.29,49808802.29,51158559.14,49451732.18,0.0,-2.64,0.72,1,Ethereum,fidelity-digital-dollar
+75,499,Coinflow USD,CFUSD,peggedUSD,fiat-backed,,47336272.24,47858205.92,52246175.97,0.0,-1.09,-9.4,,1,Solana,coinflow-usd
+76,442,Axis USD,USDx,peggedUSD,crypto-backed,0.999,46549935.47,45528789.92,47438935.11,68537441.01,2.24,-1.87,-32.08,1,Ethereum,axis-usd
+77,313,Metamask USD,MUSD,peggedUSD,fiat-backed,0.9996,45919572.48,47830362.09,40000466.72,40184567.13,-3.99,14.8,14.27,4,Monad; Ethereum; Linea; BSC,metamask-usd
+78,230,Noon USN,USN,peggedUSD,crypto-backed,0.9989,38862106.51,38854940.76,38484207.02,38925957.79,0.02,0.98,-0.16,4,Ethereum; Starknet; ZKsync Era; Sophon,noon-usn
+79,326,Metronome Synth USD,MSUSD,peggedUSD,crypto-backed,0.8388,37714341.43,37714341.43,37714312.87,43018117.22,0.0,0.0,-12.33,4,Ethereum; Base; OP Mainnet; Plasma,metronome-synth-usd
+80,290,StraitsX XUSD,XUSD,peggedUSD,fiat-backed,1.0002,37139960.92,37139960.92,37139960.92,41140839.58,0.0,0.0,-9.72,2,BSC; Ethereum,straitsx-xusd
+81,335,JupUSD,JUPUSD,peggedUSD,crypto-backed,0.9991,36836951.13,36883306.34,39074525.28,39928027.13,-0.13,-5.73,-7.74,1,Solana,jupusd
+82,226,Frankencoin,ZCHF,peggedCHF,crypto-backed,1.151,35635402.7,0.0,0.0,0.0,,,,8,Ethereum; Base; OP Mainnet; Gnosis; Polygon; Arbitrum; Avalanche; Sonic,frankencoin
+83,495,Wrapped M by M0,wM,peggedUSD,fiat-backed,,34926746.06,34917670.18,34758688.77,0.0,0.03,0.48,,3,Ethereum; Solana; Arbitrum,wrappedm-by-m0
+84,255,Aegis YUSD,YUSD,peggedUSD,fiat-backed,0.9988,34245217.13,34245217.13,34245217.43,34477345.3,0.0,-0.0,-0.67,2,Ethereum; BSC,aegis-yusd
+85,67,Bean,BEAN,peggedUSD,algorithmic,,33390536.72,33390536.72,33390536.72,33390536.72,0.0,0.0,0.0,1,Ethereum,bean
+86,4,Binance USD,BUSD,peggedUSD,fiat-backed,0.9996,33337100.8,33337100.8,33337100.8,34402413.65,0.0,0.0,-3.1,33,Ethereum; IoTeX; Avalanche; Solana; Osmosis; Near; ZKsync Era; Metis,binance-usd
+87,19,Gemini Dollar,GUSD,peggedUSD,fiat-backed,0.999,33330155.55,33096895.35,34171336.33,34620573.73,0.7,-2.46,-3.73,2,Ethereum; Wanchain,gemini-dollar
+88,410,Universal USD,USDU,peggedUSD,fiat-backed,0.9992,30735925.13,30735925.13,30735925.13,30735925.13,0.0,0.0,0.0,1,Ethereum,universal-usd
+89,101,Monerium EUR emoney,EURE,peggedEUR,fiat-backed,1.0656,29587814.98,0.0,0.0,0.0,,,,9,Gnosis; Arbitrum; Ethereum; Polygon; Linea; Noble; Base; Algorand,monerium-eur-money
+90,256,Resupply USD,REUSD,peggedUSD,crypto-backed,0.9897,28892584.65,28986207.23,29943826.23,36304474.95,-0.32,-3.51,-20.42,1,Ethereum,resupply-usd
+91,225,Zoth ZeUSD,ZeUSD,peggedUSD,fiat-backed,,27645937.19,27645937.19,27645937.19,27645937.19,0.0,0.0,0.0,4,Ethereum; Manta; Metis; Avalanche,zeusd
+92,332,pmUSD,pmUSD,peggedUSD,crypto-backed,0.3429,27514591.1,27514591.1,27514591.1,27514591.1,0.0,0.0,0.0,1,Ethereum,precious-metals-usd
+93,185,Gyroscope GYD,GYD,peggedUSD,crypto-backed,,26558618.8,26558618.8,26558618.8,26558618.8,0.0,0.0,0.0,2,Ethereum; Polygon,gyroscope-gyd
+94,106,Electronic USD,EUSD,peggedUSD,crypto-backed,0.9998,26493436.0,26478423.83,26374787.81,24577040.75,0.06,0.45,7.8,3,Ethereum; Base; Arbitrum,electronic-usd
+95,469,MoneyGram USD,MGUSD,peggedUSD,fiat-backed,,25392561.44,25392561.44,25392556.44,25319900.23,0.0,0.0,0.29,1,Stellar,moneygram-usd
+96,317,Tokenised GBP,tGBP,peggedGBP,fiat-backed,1.2763,24852789.23,0.0,0.0,0.0,,,,8,Ethereum; Base; Solana; Polygon; BSC; Arbitrum; Gnosis; Avalanche,tokenised-gbp
+97,8,Liquity USD,LUSD,peggedUSD,crypto-backed,1.006,23401285.59,23632658.46,24907735.83,26866665.92,-0.98,-6.05,-12.9,10,Ethereum; OP Mainnet; Arbitrum; Scroll; Polygon; BSC; Fantom; Avalanche,liquity-usd
+98,268,YU,YU,peggedUSD,crypto-backed,,22944649.1,22920569.6,22906827.72,22822662.43,0.11,0.17,0.53,4,Ethereum; Solana; Base; BSC,yu
+99,346,Neutrl USD,NUSD,peggedUSD,crypto-backed,,22576509.34,22576777.74,22657161.96,22694902.47,-0.0,-0.36,-0.52,1,Ethereum,nusd-2
+100,387,CAD Digital,CADD,peggedCAD,fiat-backed,0.696,22339715.91,0.0,0.0,0.0,,,,4,Tempo; Base; Ethereum; Solana,cad-digital
