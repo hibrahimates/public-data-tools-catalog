@@ -1,0 +1,2341 @@
+{
+  "store": "Public Data Tools",
+  "url": "https://public-data-tools-store.ibrahimates146.workers.dev/",
+  "totalProducts": 50,
+  "counts": {
+    "totalProducts": 50,
+    "apiKeyPlans": 7,
+    "vaults": 1,
+    "datasets": 37,
+    "scripts": 5,
+    "freeTools": 5
+  },
+  "apiBase": "https://x402-trading-intel.ibrahimates146.workers.dev",
+  "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp",
+  "proAuditApiBase": "https://x402-pro-audit.ibrahimates146.workers.dev",
+  "proAuditMcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp",
+  "payment": {
+    "method": "direct USDC or USDT transfer on a supported EVM network, then submit the transaction hash and network to POST /api/redeem",
+    "payTo": "0x45f2538a8ea875b8dd3687f45c6277cabd696eae",
+    "redeemEndpoint": "https://public-data-tools-store.ibrahimates146.workers.dev/api/redeem",
+    "chains": [
+      {
+        "chain": "base",
+        "name": "Base",
+        "chainId": 8453,
+        "network": "eip155:8453",
+        "explorer": "https://basescan.org",
+        "tokens": [
+          {
+            "symbol": "USDC",
+            "name": "USDC",
+            "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+            "decimals": 6
+          }
+        ]
+      },
+      {
+        "chain": "arbitrum",
+        "name": "Arbitrum",
+        "chainId": 42161,
+        "network": "eip155:42161",
+        "explorer": "https://arbiscan.io",
+        "tokens": [
+          {
+            "symbol": "USDC",
+            "name": "USDC",
+            "address": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDC.e",
+            "name": "USDC.e (bridged)",
+            "address": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDT",
+            "name": "USDT",
+            "address": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+            "decimals": 6
+          }
+        ]
+      },
+      {
+        "chain": "polygon",
+        "name": "Polygon",
+        "chainId": 137,
+        "network": "eip155:137",
+        "explorer": "https://polygonscan.com",
+        "tokens": [
+          {
+            "symbol": "USDC",
+            "name": "USDC",
+            "address": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDC.e",
+            "name": "USDC.e (bridged)",
+            "address": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDT",
+            "name": "USDT",
+            "address": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
+            "decimals": 6
+          }
+        ]
+      },
+      {
+        "chain": "optimism",
+        "name": "Optimism",
+        "chainId": 10,
+        "network": "eip155:10",
+        "explorer": "https://optimistic.etherscan.io",
+        "tokens": [
+          {
+            "symbol": "USDC",
+            "name": "USDC",
+            "address": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDC.e",
+            "name": "USDC.e (bridged)",
+            "address": "0x7F5c764cBc14f9669B88837ca1490cCa17c31607",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDT",
+            "name": "USDT",
+            "address": "0x94b008aA00579c1307B0EF2c499aD98a8ce58e58",
+            "decimals": 6
+          }
+        ]
+      },
+      {
+        "chain": "bsc",
+        "name": "BNB Chain",
+        "chainId": 56,
+        "network": "eip155:56",
+        "explorer": "https://bscscan.com",
+        "tokens": [
+          {
+            "symbol": "USDC",
+            "name": "USDC (Binance-Peg)",
+            "address": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+            "decimals": 18
+          },
+          {
+            "symbol": "USDT",
+            "name": "USDT (Binance-Peg)",
+            "address": "0x55d398326f99059fF775485246999027B3197955",
+            "decimals": 18
+          }
+        ]
+      },
+      {
+        "chain": "ethereum",
+        "name": "Ethereum",
+        "chainId": 1,
+        "network": "eip155:1",
+        "explorer": "https://etherscan.io",
+        "tokens": [
+          {
+            "symbol": "USDC",
+            "name": "USDC",
+            "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+            "decimals": 6
+          },
+          {
+            "symbol": "USDT",
+            "name": "USDT",
+            "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+            "decimals": 6
+          }
+        ]
+      }
+    ]
+  },
+  "apiKeyPlans": [
+    {
+      "slug": "api-key-starter",
+      "kind": "apikey",
+      "title": "Prepaid API Key + Hosted MCP: Starter",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-starter",
+      "summary": "25,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 90 days.",
+      "details": [
+        "Instant API key delivery (pdt_...) upon on-chain confirmation",
+        "Works with Cursor, Claude Desktop, Windsurf, and standard HTTP clients",
+        "Covers all 16 endpoints: crypto intel, weather, news, Steam, HN, ATS jobs, Substack, App Store, Google Play, Telegram",
+        "No subscription, no card, no bank account required"
+      ],
+      "scope": "trading-intel",
+      "credits": 25000,
+      "validDays": 90,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "api-key-pro",
+      "kind": "apikey",
+      "title": "Prepaid API Key + Hosted MCP: Pro",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-pro",
+      "summary": "75,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 180 days.",
+      "details": [
+        "3x the call volume of Starter at $0.00065 per call",
+        "Instant pdt_... key + ready-to-paste mcp.json and curl snippet",
+        "Remaining credit balance returned in X-Credits-Remaining response header"
+      ],
+      "scope": "trading-intel",
+      "credits": 75000,
+      "validDays": 180,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "api-key-team",
+      "kind": "apikey",
+      "title": "Prepaid API Key + Hosted MCP: Team",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-team",
+      "summary": "250,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 365 days.",
+      "details": [
+        "High-volume tier for automated pipelines and agent fleets ($0.00040 per call)",
+        "One-year validity with instant on-chain provisioning across 6 EVM chains",
+        "Compatible with Authorization: Bearer pdt_... and X-API-Key headers"
+      ],
+      "scope": "trading-intel",
+      "credits": 250000,
+      "validDays": 365,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "pro-audit-starter",
+      "kind": "apikey",
+      "title": "Pro Audit & Enrichment API Key + MCP: Starter",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-starter",
+      "summary": "250 live calls across Domain Security Audit, Deep Token Audit, B2B Company Enrichment, and x402 Endpoint Audit (REST + Hosted MCP). Valid for 90 days.",
+      "details": [
+        "Effective $0.156/call vs $0.25-$0.50 pay-per-call x402 pricing",
+        "Instant pdt_... API key + ready-to-paste mcp.json for x402-pro-audit /mcp",
+        "Covers DNSSEC/SPF/DMARC/headers audit, GoPlus+Honeypot+DexScreener+Sourcify token audit, and company tech-stack enrichment",
+        "No subscription, no card, no bank account required"
+      ],
+      "scope": "pro-audit",
+      "credits": 250,
+      "validDays": 90,
+      "mcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "pro-audit-growth",
+      "kind": "apikey",
+      "title": "Pro Audit & Enrichment API Key + MCP: Growth",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 69,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-growth",
+      "summary": "750 live calls across all 4 Pro Audit & Company Enrichment REST + Hosted MCP endpoints. Valid for 180 days.",
+      "details": [
+        "3x the call volume of Starter at $0.092/call",
+        "Instant on-chain provisioning across 6 EVM chains (USDC/USDT)",
+        "Remaining credit balance returned in X-Credits-Remaining response header"
+      ],
+      "scope": "pro-audit",
+      "credits": 750,
+      "validDays": 180,
+      "mcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "pro-audit-agency",
+      "kind": "apikey",
+      "title": "Pro Audit & Enrichment API Key + MCP: Agency",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-agency",
+      "summary": "2,000 live calls across all 4 Pro Audit & Company Enrichment REST + Hosted MCP endpoints. Valid for 365 days.",
+      "details": [
+        "High-volume tier for security teams, lead enrichment pipelines, and agent fleets ($0.049/call)",
+        "One-year validity with Authorization: Bearer pdt_... and X-API-Key header support",
+        "Works with Cursor, Claude Desktop, Windsurf, and standard HTTP clients"
+      ],
+      "scope": "pro-audit",
+      "credits": 2000,
+      "validDays": 365,
+      "mcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "all-access-api-key",
+      "kind": "apikey",
+      "title": "All-Access API Key + Both Hosted MCP Servers",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/all-access-api-key",
+      "summary": "100,000 live calls across BOTH x402-trading-intel (16 public data & crypto endpoints + /mcp) AND x402-pro-audit (4 domain security, token audit & B2B enrichment endpoints + /mcp). Valid for 365 days.",
+      "details": [
+        "One pdt_... key unlocks all 20 REST endpoints and both Hosted Remote MCP servers",
+        "Instant mcp.json containing both public-data-tools and pro-audit-enrichment servers",
+        "Ideal for full-stack AI agent fleets, security + market research pipelines, and teams",
+        "Valid for 365 days with no subscription, card, or bank account required"
+      ],
+      "scope": "all",
+      "credits": 100000,
+      "validDays": 365,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp",
+      "proAuditMcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    }
+  ],
+  "vaults": [
+    {
+      "slug": "complete-datasets-vault",
+      "kind": "vault",
+      "title": "Complete 37-Dataset Vault (All Ready-to-Use Datasets)",
+      "category": "Dataset Bundle",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/complete-datasets-vault",
+      "summary": "Unlock instant direct downloads for ALL 37 ready-to-use CSV + JSON datasets in one payment ($1,623 combined individual value for $99 — save $1,524 / 93%).",
+      "details": [
+        "Includes all 37 datasets (14,040+ verified live rows): DeFi, Stablecoins, Perps, RWA, Web3 Hacks, CVE Security, AI Models/Datasets/Papers, GitHub/PyPI/npm/Crates benchmarks, Global Remote & Funded Tech Hiring, Prediction Markets, Gaming, and Macro",
+        "One transaction unlocks direct zip downloads for every dataset immediately",
+        "All datasets collected live on 2026-12-21; 100% public, anonymized, PII-safe data"
+      ],
+      "includesDatasets": [
+        "ai-tech-hiring-pack",
+        "crypto-wallet-reviews-pack",
+        "steam-games-reviews-pack",
+        "defi-protocols-tvl-yields-pack",
+        "b2b-ai-saas-companies-enriched-pack",
+        "x402-mcp-ecosystem-benchmark-pack",
+        "web3-hacks-exploits-security-pack",
+        "ai-agents-mcp-github-benchmark-pack",
+        "crypto-derivatives-funding-venues-pack",
+        "funded-tech-ai-hiring-expanded-pack",
+        "stablecoins-market-supply-chains-pack",
+        "defi-hacks-exploits-postmortems-pack",
+        "defi-fees-revenue-protocols-pack",
+        "dex-volumes-chains-benchmark-pack",
+        "crypto-bridges-crosschain-volume-pack",
+        "huggingface-top-open-llms-pack",
+        "huggingface-top-datasets-benchmark-pack",
+        "pypi-top-ai-data-packages-pack",
+        "npm-top-typescript-dev-packages-pack",
+        "indie-saas-hn-launches-pack",
+        "remote-engineering-jobs-global-pack",
+        "top-crypto-coins-market-metrics-pack",
+        "prediction-markets-polymarket-pack",
+        "steam-top-indie-games-benchmarks-pack",
+        "l2-chains-ecosystem-benchmark-pack",
+        "crypto-treasuries-corporate-holdings-pack",
+        "defi-options-perps-aggregators-pack",
+        "crypto-rwa-oracles-staking-protocols-pack",
+        "base-solana-arbitrum-top-pools-pack",
+        "github-top-security-devsecops-tools-pack",
+        "github-top-rust-go-infra-projects-pack",
+        "crates-io-top-rust-packages-pack",
+        "huggingface-top-spaces-ai-apps-pack",
+        "arxiv-latest-ai-agent-papers-pack",
+        "cve-recent-critical-vulnerabilities-pack",
+        "global-public-apis-directory-pack",
+        "world-macro-countries-indicators-pack"
+      ],
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/complete-datasets-vault",
+      "rowCount": 14040
+    }
+  ],
+  "datasets": [
+    {
+      "slug": "ai-tech-hiring-pack",
+      "kind": "dataset",
+      "title": "AI & Tech Hiring Dataset (CSV + JSON)",
+      "category": "Tech Hiring & Talent",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/ai-tech-hiring-pack",
+      "summary": "Fresh structured snapshot of 1,112 live open roles across 10 leading AI and tech companies (Stripe, OpenAI, Anthropic, Scale AI, Databricks, Figma, Cloudflare, Perplexity, Linear, Palantir).",
+      "details": [
+        "Collected from public Greenhouse, Ashby, and Lever career boards on 2026-12-21",
+        "Includes company, provider, role title, location, department, remote flag, timestamp, and direct URL",
+        "Emails and phone numbers masked; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "ai-tech-hiring-pack.zip",
+      "bytes": 84570,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/ai-tech-hiring-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/ai-tech-hiring-pack?tx={txHash}&chain={chain}",
+      "rowCount": 1112
+    },
+    {
+      "slug": "crypto-wallet-reviews-pack",
+      "kind": "dataset",
+      "title": "Crypto Wallet & Exchange App Reviews Dataset (CSV + JSON)",
+      "category": "Crypto Market Intelligence",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-wallet-reviews-pack",
+      "summary": "910 anonymized Apple App Store (iOS) and Google Play (Android) user reviews for MetaMask, Coinbase, Phantom, Trust Wallet, and Kraken.",
+      "details": [
+        "Collected on 2026-12-21 for product research, support triage, and sentiment analysis",
+        "Includes app, platform (ios/android), star rating, title, review text, app version, and date",
+        "Reviewer names and identities stripped; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "crypto-wallet-reviews-pack.zip",
+      "bytes": 135648,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-wallet-reviews-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-wallet-reviews-pack?tx={txHash}&chain={chain}",
+      "rowCount": 910
+    },
+    {
+      "slug": "steam-games-reviews-pack",
+      "kind": "dataset",
+      "title": "Steam Games User Reviews Dataset (CSV + JSON)",
+      "category": "Gaming & Steam Analytics",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/steam-games-reviews-pack",
+      "summary": "599 anonymized English Steam user reviews across six popular games (Hades, Dota 2, Balatro, Hollow Knight, Stardew Valley, Counter-Strike 2).",
+      "details": [
+        "Collected from Valve's public review API on 2026-12-21",
+        "Includes game name, app ID, recommendation boolean, playtime hours, helpful votes, date, and review text",
+        "Steam user IDs excluded; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "steam-games-reviews-pack.zip",
+      "bytes": 67042,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/steam-games-reviews-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/steam-games-reviews-pack?tx={txHash}&chain={chain}",
+      "rowCount": 599
+    },
+    {
+      "slug": "defi-protocols-tvl-yields-pack",
+      "kind": "dataset",
+      "title": "DeFi Protocols TVL & Yield Pools Dataset (CSV + JSON)",
+      "category": "DeFi & Yields",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-protocols-tvl-yields-pack",
+      "summary": "Live DeFiLlama snapshot of the top 350 non-CEX DeFi protocols by TVL plus the top 200 high-liquidity yield pools (TVL >= $1M) across Ethereum, Base, Arbitrum, Optimism, Polygon, Solana, and BSC.",
+      "details": [
+        "Protocols file: TVL, 1d/7d changes, market cap, chain presence, audit count, website, X handle, and GitHub org",
+        "Yield pools file: chain, project, token symbol, TVL, base vs reward APY split, stablecoin flag, and IL risk",
+        "Collected live on 2026-12-21; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "defi-protocols-tvl-yields-pack.zip",
+      "bytes": 61507,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-protocols-tvl-yields-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-protocols-tvl-yields-pack?tx={txHash}&chain={chain}",
+      "rowCount": 550
+    },
+    {
+      "slug": "b2b-ai-saas-companies-enriched-pack",
+      "kind": "dataset",
+      "title": "B2B AI, DevTools & Crypto Companies Enriched Dataset (CSV + JSON)",
+      "category": "SaaS & Startup Intelligence",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/b2b-ai-saas-companies-enriched-pack",
+      "summary": "Live technical and security dossier of 161 leading AI, DevTools, Cloud/Infra, Fintech, and Crypto companies: email workspace provider, CDN/WAF, detected tech stack, SaaS verifications, security score (0-100), and HN mentions.",
+      "details": [
+        "Collected live on 2026-12-21 via public DNS-over-HTTPS (MX/TXT/DMARC/DNSSEC), HTTPS headers, and HN Algolia index",
+        "Built for B2B tech-stack targeting, security prospecting, and market intelligence",
+        "100% public company signals only; zero personal emails, phones, or private PII"
+      ],
+      "file": "b2b-ai-saas-companies-enriched-pack.zip",
+      "bytes": 16904,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/b2b-ai-saas-companies-enriched-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/b2b-ai-saas-companies-enriched-pack?tx={txHash}&chain={chain}",
+      "rowCount": 161
+    },
+    {
+      "slug": "x402-mcp-ecosystem-benchmark-pack",
+      "kind": "dataset",
+      "title": "x402 Paid Agent API Ecosystem Benchmark Dataset (CSV + JSON)",
+      "category": "AI & MCP Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/x402-mcp-ecosystem-benchmark-pack",
+      "summary": "Live market intelligence snapshot of 400 x402 paid-API services plus a category-level pricing summary covering endpoint counts, minimum call prices, uptime, latency, compliance grades, and networks.",
+      "details": [
+        "Collected live from x402-list.com public index on 2026-12-21",
+        "Includes x402_services_benchmark.csv/.json and x402_category_summary.csv with median and average call pricing",
+        "Built for AI agent builders, x402 API publishers, and researchers benchmarking pricing and competition"
+      ],
+      "file": "x402-mcp-ecosystem-benchmark-pack.zip",
+      "bytes": 116504,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/x402-mcp-ecosystem-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/x402-mcp-ecosystem-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "web3-hacks-exploits-security-pack",
+      "kind": "dataset",
+      "title": "Web3 & DeFi Hacks, Exploits & Security Incidents Dataset (CSV + JSON)",
+      "category": "Web3 Security",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/web3-hacks-exploits-security-pack",
+      "summary": "Live DeFiLlama database of the 450 most recent Web3 and DeFi hacks and exploits (through 2026-12-19) plus a 62-vector attack-technique loss summary CSV.",
+      "details": [
+        "Includes incident date, protocol, USD amount lost, classification, attack technique, target type, bridge flag, returned funds, chains, and source URL",
+        "Includes attack_techniques_summary.csv aggregating incident count, total USD lost, and average loss per attack vector",
+        "Built for smart contract auditors, DeFi risk teams, security researchers, and insurance analysts"
+      ],
+      "file": "web3-hacks-exploits-security-pack.zip",
+      "bytes": 22112,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/web3-hacks-exploits-security-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/web3-hacks-exploits-security-pack?tx={txHash}&chain={chain}",
+      "rowCount": 450
+    },
+    {
+      "slug": "ai-agents-mcp-github-benchmark-pack",
+      "kind": "dataset",
+      "title": "Top 280 AI Agent, MCP & LLM Framework GitHub Benchmark (CSV + JSON)",
+      "category": "AI & MCP Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/ai-agents-mcp-github-benchmark-pack",
+      "summary": "Live benchmark of the top 280 deduplicated open-source AI Agent, Model Context Protocol (MCP), and LLM framework repositories ranked by GitHub stars.",
+      "details": [
+        "Includes repo full name, stars, forks, open issues, primary language, SPDX license, topics, created/pushed dates, homepage, and description",
+        "Collected live from GitHub public search API on 2026-12-21",
+        "Built for AI engineering leaders, VC/market researchers, and developer tool builders tracking open-source momentum"
+      ],
+      "file": "ai-agents-mcp-github-benchmark-pack.zip",
+      "bytes": 76608,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/ai-agents-mcp-github-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/ai-agents-mcp-github-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 280
+    },
+    {
+      "slug": "crypto-derivatives-funding-venues-pack",
+      "kind": "dataset",
+      "title": "Multi-Venue Crypto Perpetuals Funding, OI & Protocol Fees Dataset (CSV + JSON)",
+      "category": "DeFi & Trading",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-derivatives-funding-venues-pack",
+      "summary": "Live cross-venue snapshot of 320 active crypto perpetual futures markets across Hyperliquid, Bybit, OKX, and dYdX v4 (normalized annualized funding %, OI, 24h volume) plus 120 top DeFi protocols by 24h/30d fees.",
+      "details": [
+        "Includes crypto_perps_funding_oi.csv/.json with 1h/8h funding normalized to annualized_funding_pct for carry and basis comparison",
+        "Includes defi_protocol_fees_leaderboard.csv covering 24h, 7d, and 30d protocol fee generation across chains",
+        "Collected live on 2026-12-21 from public keyless exchange and DeFiLlama APIs"
+      ],
+      "file": "crypto-derivatives-funding-venues-pack.zip",
+      "bytes": 23091,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-derivatives-funding-venues-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-derivatives-funding-venues-pack?tx={txHash}&chain={chain}",
+      "rowCount": 320
+    },
+    {
+      "slug": "funded-tech-ai-hiring-expanded-pack",
+      "kind": "dataset",
+      "title": "Expanded Funded AI, Crypto & DevTools Active Hiring Dataset (CSV + JSON)",
+      "category": "Tech Hiring & Talent",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/funded-tech-ai-hiring-expanded-pack",
+      "summary": "739 live open roles across 16 fast-growing funded AI, Crypto, Security, Infra, and DevTools companies (Coinbase, Vercel, Datadog, Grafana Labs, Tailscale, Cohere, ElevenLabs, Replit, Vanta, Harvey, Supabase, PostHog, Modal, LangChain, Phantom, Render) plus a hiring-velocity summary CSV.",
+      "details": [
+        "100% distinct from the 10-company starter hiring pack (zero overlapping companies)",
+        "Prioritizes engineering, AI/ML, product, and security roles; includes company_hiring_velocity.csv with total open, remote, and technical role counts",
+        "Collected live on 2026-12-21 from public Greenhouse and Ashby JSON career boards; emails masked"
+      ],
+      "file": "funded-tech-ai-hiring-expanded-pack.zip",
+      "bytes": 52746,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/funded-tech-ai-hiring-expanded-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/funded-tech-ai-hiring-expanded-pack?tx={txHash}&chain={chain}",
+      "rowCount": 739
+    },
+    {
+      "slug": "stablecoins-market-supply-chains-pack",
+      "kind": "dataset",
+      "title": "Stablecoins Market Supply & Multi-Chain Distribution Pack",
+      "category": "DeFi & Stablecoins",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/stablecoins-market-supply-chains-pack",
+      "summary": "Live circulating supply, peg mechanisms, 1d/7d/30d supply shifts, and chain distribution for top stablecoins.",
+      "details": [
+        "350 active stablecoins ranked by circulating USD supply with live prices",
+        "Includes 1-day, 7-day, and 30-day supply change percentages and peg mechanisms",
+        "Multi-chain deployment footprint across Ethereum, Tron, Solana, Base, Arbitrum, and L2s"
+      ],
+      "file": "stablecoins-market-supply-chains-pack.zip",
+      "bytes": 43449,
+      "storage": "kv",
+      "sha256": "fb6c528a2fa2f4682d8ee1665c9e00f8f01156d1529d87b65e97c30c6b982e37",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/stablecoins-market-supply-chains-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/stablecoins-market-supply-chains-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "defi-hacks-exploits-postmortems-pack",
+      "kind": "dataset",
+      "title": "DeFi Hacks, Exploits & Security Postmortems Pack",
+      "category": "Web3 Security",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-hacks-exploits-postmortems-pack",
+      "summary": "500 documented DeFi and bridge security exploits with USD losses, attack vectors, classifications, and source links.",
+      "details": [
+        "500 most recent documented DeFi and cross-chain exploits sorted chronologically",
+        "Structured attack technique, root-cause classification, target type, and recovered funds",
+        "Ready for smart-contract audit checklists, risk models, and security research reports"
+      ],
+      "file": "defi-hacks-exploits-postmortems-pack.zip",
+      "bytes": 23802,
+      "storage": "kv",
+      "sha256": "c7a4151e90c09f2990e9841e0542d5bd1e11c6bfef82cca94147da4d7b09ac79",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-hacks-exploits-postmortems-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-hacks-exploits-postmortems-pack?tx={txHash}&chain={chain}",
+      "rowCount": 500
+    },
+    {
+      "slug": "defi-fees-revenue-protocols-pack",
+      "kind": "dataset",
+      "title": "DeFi Protocol Fees & On-Chain Revenue Pack",
+      "category": "DeFi & On-Chain Revenue",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-fees-revenue-protocols-pack",
+      "summary": "Top 350 fee-generating crypto protocols ranked by 30-day on-chain fees with 24h, 7d, 1y, and all-time totals.",
+      "details": [
+        "Top 350 revenue-producing protocols across DEXs, lending, perps, L1/L2s, and infra",
+        "Multi-horizon fee metrics (24h, 7d, 30d, 1y, all-time) plus momentum percentages",
+        "Clean CSV and JSON schema ready for valuation multiples and fundamental screening"
+      ],
+      "file": "defi-fees-revenue-protocols-pack.zip",
+      "bytes": 46536,
+      "storage": "kv",
+      "sha256": "5af170b34f37ed896a4080cc43f09d62f9df52de48a2ba1757f797c7ac08dafd",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-fees-revenue-protocols-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-fees-revenue-protocols-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "dex-volumes-chains-benchmark-pack",
+      "kind": "dataset",
+      "title": "DEX Trading Volumes & Multi-Chain Benchmark Pack",
+      "category": "DeFi & DEX Markets",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/dex-volumes-chains-benchmark-pack",
+      "summary": "Top 300 decentralized exchanges ranked by 30-day trading volume with 24h, 7d, 1y, and chain coverage.",
+      "details": [
+        "Top 300 active DEX venues with 24h, 7d, 30d, 1y, and cumulative volume in USD",
+        "Includes 1d, 7d, and 30d volume growth rates and multi-chain deployment counts",
+        "Ideal for liquidity routing, market-share tracking, and token launch venue selection"
+      ],
+      "file": "dex-volumes-chains-benchmark-pack.zip",
+      "bytes": 41248,
+      "storage": "kv",
+      "sha256": "929f7eb63a314a95164a6cd4bb92c3f6d1b9d746c3de82531c9ce04feb7f1260",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/dex-volumes-chains-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/dex-volumes-chains-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "crypto-bridges-crosschain-volume-pack",
+      "kind": "dataset",
+      "title": "Crypto Bridges & Cross-Chain Volume Benchmark Pack",
+      "category": "Cross-Chain Infrastructure",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-bridges-crosschain-volume-pack",
+      "summary": "300+ cross-chain bridges, canonical bridges, and bridge aggregators with TVL, aggregator volumes, and chain footprints.",
+      "details": [
+        "320 bridge and cross-chain protocols combining locked TVL and aggregator volume",
+        "Covers canonical L2 bridges, third-party messaging bridges, and routing aggregators",
+        "Structured chain counts, 1d/7d shifts, and official protocol URLs"
+      ],
+      "file": "crypto-bridges-crosschain-volume-pack.zip",
+      "bytes": 30948,
+      "storage": "kv",
+      "sha256": "9faf5d9f5690d07fd717f5cecd330757eaec83c9fb91b6936bbd5a68da2a04a9",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-bridges-crosschain-volume-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-bridges-crosschain-volume-pack?tx={txHash}&chain={chain}",
+      "rowCount": 320
+    },
+    {
+      "slug": "huggingface-top-open-llms-pack",
+      "kind": "dataset",
+      "title": "Hugging Face Top 300 Open AI Models Benchmark Pack",
+      "category": "AI & Open Models",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/huggingface-top-open-llms-pack",
+      "summary": "Top 300 most-downloaded open AI models on Hugging Face with 30-day downloads, likes, pipeline tasks, and licenses.",
+      "details": [
+        "Top 300 open-weight models ranked by real 30-day download velocity",
+        "Structured pipeline task tags, ML framework/library, license, and gated-access status",
+        "Direct Hugging Face model URLs and organization attribution for AI infra benchmarking"
+      ],
+      "file": "huggingface-top-open-llms-pack.zip",
+      "bytes": 40138,
+      "storage": "kv",
+      "sha256": "2571f22f76d90ccb2e09f9b423744126ff4435a2a3d3cb3351a93822e48770b0",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/huggingface-top-open-llms-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/huggingface-top-open-llms-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "huggingface-top-datasets-benchmark-pack",
+      "kind": "dataset",
+      "title": "Hugging Face Top 300 AI Training & Eval Datasets Pack",
+      "category": "AI Training Datasets",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/huggingface-top-datasets-benchmark-pack",
+      "summary": "Top 300 most-downloaded public AI training and evaluation datasets with download counts, task categories, and licenses.",
+      "details": [
+        "Top 300 public AI datasets ranked by 30-day Hugging Face Hub downloads",
+        "Extracted task categories, license tags, gated flags, and last-modified timestamps",
+        "Ready for ML dataset discovery, compliance reviews, and benchmark curation"
+      ],
+      "file": "huggingface-top-datasets-benchmark-pack.zip",
+      "bytes": 37642,
+      "storage": "kv",
+      "sha256": "1cae52db246e8b444e93ae96d7e04a803403ae15eda1afc2b1f3ded7f8e2c73a",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/huggingface-top-datasets-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/huggingface-top-datasets-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "pypi-top-ai-data-packages-pack",
+      "kind": "dataset",
+      "title": "PyPI Top 200 AI, Data & Python Dev Packages Pack",
+      "category": "Developer & Python Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pypi-top-ai-data-packages-pack",
+      "summary": "200 high-adoption Python AI, ML, data engineering, and API packages with 30-day download counts, versions, and licenses.",
+      "details": [
+        "200 core Python AI, ML, data, scraping, and backend packages with 30-day PyPI downloads",
+        "Live-enriched from PyPI JSON API with latest versions, Python version constraints, and licenses",
+        "Zero personal PII (maintainer emails stripped) with clean repository and PyPI URLs"
+      ],
+      "file": "pypi-top-ai-data-packages-pack.zip",
+      "bytes": 25461,
+      "storage": "kv",
+      "sha256": "33045a741052dddb097f110ebfad93dfe4d611b40bc1a8ab8eea0d3af8d9b3ca",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/pypi-top-ai-data-packages-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/pypi-top-ai-data-packages-pack?tx={txHash}&chain={chain}",
+      "rowCount": 200
+    },
+    {
+      "slug": "npm-top-typescript-dev-packages-pack",
+      "kind": "dataset",
+      "title": "npm Top 300 TypeScript, AI, MCP & Web3 Packages Pack",
+      "category": "Developer & TypeScript Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/npm-top-typescript-dev-packages-pack",
+      "summary": "300 high-scoring npm packages across TypeScript AI, MCP SDKs, Web3, and CLI devtools with quality and popularity scores.",
+      "details": [
+        "300 deduplicated npm packages across AI, MCP, Web3, and TypeScript developer tooling",
+        "Includes npm registry final, popularity, quality, and maintenance sub-scores",
+        "Maintainer counts, release timestamps, and repository links with zero personal PII"
+      ],
+      "file": "npm-top-typescript-dev-packages-pack.zip",
+      "bytes": 57032,
+      "storage": "kv",
+      "sha256": "fd7796033dfbca88dc1d25794e5789b69b06c1361cbce5f2bd71c232a468535a",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/npm-top-typescript-dev-packages-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/npm-top-typescript-dev-packages-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "indie-saas-hn-launches-pack",
+      "kind": "dataset",
+      "title": "High-Engagement Indie SaaS & Show HN Launches Pack (2025-2026)",
+      "category": "SaaS & Startup Intelligence",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/indie-saas-hn-launches-pack",
+      "summary": "350 high-engagement 2025-2026 Show HN product launches with points, comment counts, launch domains, and discussion links.",
+      "details": [
+        "350 verified 2025-2026 Show HN launches with external product URLs ranked by points",
+        "Clean extracted product domains, community engagement metrics, and launch timestamps",
+        "Built for seed investors, B2B SaaS founders, and product-market-fit research"
+      ],
+      "file": "indie-saas-hn-launches-pack.zip",
+      "bytes": 53556,
+      "storage": "kv",
+      "sha256": "6e3ce292c23de09538ef9ea155038c790ba5e83fafafcafae32f67655af3ba37",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/indie-saas-hn-launches-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/indie-saas-hn-launches-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "remote-engineering-jobs-global-pack",
+      "kind": "dataset",
+      "title": "Global Remote Engineering & Tech Jobs Pack",
+      "category": "Tech Hiring & Talent",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/remote-engineering-jobs-global-pack",
+      "summary": "400 live global remote and European tech job postings with company names, roles, tags, locations, and direct URLs.",
+      "details": [
+        "400 live tech, software, AI, and product job postings from Remotive and Arbeitnow",
+        "Structured company names, remote flags, skill tags, salary strings where disclosed, and dates",
+        "Zero personal PII; ready for recruiting agencies, HR-tech benchmarks, and hiring-signal feeds"
+      ],
+      "file": "remote-engineering-jobs-global-pack.zip",
+      "bytes": 50795,
+      "storage": "kv",
+      "sha256": "12b45a2b4d1c88641a87c6bf9b642a70a29461ff3c76a72ebf9f0d3a3a07f89d",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/remote-engineering-jobs-global-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/remote-engineering-jobs-global-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "top-crypto-coins-market-metrics-pack",
+      "kind": "dataset",
+      "title": "Top 250 Cryptocurrencies Market & Supply Metrics Pack",
+      "category": "Crypto Market Intelligence",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/top-crypto-coins-market-metrics-pack",
+      "summary": "Top 250 cryptocurrencies by market cap with live price, FDV, 24h volume, ATH drawdown, and circulating vs. max supply.",
+      "details": [
+        "Top 250 crypto assets ranked by market capitalization with live USD pricing",
+        "Includes FDV, volume-to-market-cap inputs, ATH distance, and supply overhang ratios",
+        "Clean flat CSV and JSON ready for quant screens, portfolio analytics, and backtesting"
+      ],
+      "file": "top-crypto-coins-market-metrics-pack.zip",
+      "bytes": 34579,
+      "storage": "kv",
+      "sha256": "7a50beac0ac2a658a38d4160cd9f7ba4e379fc7391f19e9fcf2ab2ead2c06936",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/top-crypto-coins-market-metrics-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/top-crypto-coins-market-metrics-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "prediction-markets-polymarket-pack",
+      "kind": "dataset",
+      "title": "Polymarket Top 300 Active Prediction Markets Pack",
+      "category": "Prediction Markets & Quant",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/prediction-markets-polymarket-pack",
+      "summary": "Top 300 active Polymarket prediction markets ranked by volume with implied outcome probabilities, liquidity, and end dates.",
+      "details": [
+        "300 active prediction markets ordered by cumulative USD trading volume",
+        "Live implied outcome prices, 24h volume, orderbook liquidity, and resolution dates",
+        "High-signal event-probability snapshot for quant desks, newsrooms, and AI forecasting agents"
+      ],
+      "file": "prediction-markets-polymarket-pack.zip",
+      "bytes": 52437,
+      "storage": "kv",
+      "sha256": "f97868a505fdda211972dce44b29a236fac1e1395df52477e6fca124023ab6af",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/prediction-markets-polymarket-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/prediction-markets-polymarket-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "steam-top-indie-games-benchmarks-pack",
+      "kind": "dataset",
+      "title": "Steam Top Games & Indie Benchmarks Pack",
+      "category": "Gaming & Steam Analytics",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/steam-top-indie-games-benchmarks-pack",
+      "summary": "350 top Steam and indie titles with estimated owner bands, review ratios, concurrent players, playtime, and pricing.",
+      "details": [
+        "350 top-performing Steam and indie games ranked by total player review volume",
+        "Includes estimated owner brackets, positive review %, CCU, median playtime, and pricing",
+        "Built for game publishers, indie studios, pricing analysts, and gaming-sector investors"
+      ],
+      "file": "steam-top-indie-games-benchmarks-pack.zip",
+      "bytes": 45270,
+      "storage": "kv",
+      "sha256": "34d70d294f99dab7b802efebd677b3b8845b70d93f619b6d202e886470843879",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/steam-top-indie-games-benchmarks-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/steam-top-indie-games-benchmarks-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "l2-chains-ecosystem-benchmark-pack",
+      "kind": "dataset",
+      "title": "L1 & L2 Blockchain Ecosystems Master Benchmark Pack",
+      "category": "L1/L2 Chain Benchmarks",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/l2-chains-ecosystem-benchmark-pack",
+      "summary": "350 L1 and L2 blockchains combining TVL, stablecoin supply, DEX volumes, fee revenue, and active protocol counts.",
+      "details": [
+        "350 L1 and L2 chains merged across TVL, stablecoin liquidity, DEX volume, and fees",
+        "Single master table linking native chain IDs, token symbols, and ecosystem protocol counts",
+        "Built for ecosystem researchers, infrastructure BD teams, and multi-chain deployment planning"
+      ],
+      "file": "l2-chains-ecosystem-benchmark-pack.zip",
+      "bytes": 33747,
+      "storage": "kv",
+      "sha256": "18364a7a294392b7233cdda9c3851673b0bc0d821fd46e5e3f20c24bc0102190",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/l2-chains-ecosystem-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/l2-chains-ecosystem-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "crypto-treasuries-corporate-holdings-pack",
+      "kind": "dataset",
+      "title": "Corporate Crypto Treasuries & Institutional Reserves Pack",
+      "category": "DeFi & Treasuries",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-treasuries-corporate-holdings-pack",
+      "summary": "Public company Bitcoin and Ethereum treasury holdings alongside institutional exchange and on-chain reserve balances in USD.",
+      "details": [
+        "332 public corporate BTC/ETH treasuries, institutional CEX reserves, and reserve protocols",
+        "Includes token holdings, entry cost basis vs current USD valuation, and percentage of circulating supply",
+        "Combines CoinGecko corporate treasury disclosures with live DeFiLlama reserve balances"
+      ],
+      "file": "crypto-treasuries-corporate-holdings-pack.zip",
+      "bytes": 26473,
+      "storage": "kv",
+      "sha256": "078cb758561e58290f30e0a8652f2bb3e5230ca2cf7ec5454af64fbcbb8983b1",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-treasuries-corporate-holdings-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-treasuries-corporate-holdings-pack?tx={txHash}&chain={chain}",
+      "rowCount": 332
+    },
+    {
+      "slug": "defi-options-perps-aggregators-pack",
+      "kind": "dataset",
+      "title": "DeFi Options & DEX Aggregators Volume Benchmark Pack",
+      "category": "DeFi & Trading",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-options-perps-aggregators-pack",
+      "summary": "On-chain options venues and DEX aggregators ranked by 24h, 7d, 30d, and all-time USD trading volume across chains.",
+      "details": [
+        "250 on-chain options and DEX aggregator venues ranked by 30-day volume",
+        "Normalized 24h, 7d, 30d, and cumulative USD volumes with 1d/7d/30d growth rates",
+        "Multi-chain deployment coverage for market-share and routing analytics"
+      ],
+      "file": "defi-options-perps-aggregators-pack.zip",
+      "bytes": 27853,
+      "storage": "kv",
+      "sha256": "aa893e1196702290acef7dcb8062c4c73a6179cc4fae74cacbc950c0116b8256",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-options-perps-aggregators-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-options-perps-aggregators-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "crypto-rwa-oracles-staking-protocols-pack",
+      "kind": "dataset",
+      "title": "Crypto RWA, Oracles & Liquid Staking Protocols Pack",
+      "category": "RWA & Infrastructure",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-rwa-oracles-staking-protocols-pack",
+      "summary": "300 RWA, oracle network, liquid staking, and restaking protocols with TVL/TVS, 1d/7d growth, market cap, and chain coverage.",
+      "details": [
+        "300 protocols across RWA, oracle networks, liquid staking, and restaking",
+        "Includes TVL/TVS in USD, 1-day and 7-day momentum, market cap, and secured protocol counts",
+        "Structured for institutional RWA due diligence, oracle dependency mapping, and staking yield research"
+      ],
+      "file": "crypto-rwa-oracles-staking-protocols-pack.zip",
+      "bytes": 30756,
+      "storage": "kv",
+      "sha256": "49cbafca252289a6585d11ae6f454f4cb2f2e77079bf588968907397e1cd5764",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-rwa-oracles-staking-protocols-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-rwa-oracles-staking-protocols-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "base-solana-arbitrum-top-pools-pack",
+      "kind": "dataset",
+      "title": "Base, Solana & Arbitrum Top DeFi Yield Pools Pack",
+      "category": "DeFi Yields",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/base-solana-arbitrum-top-pools-pack",
+      "summary": "350 highest-TVL DeFi liquidity and lending pools on Base, Solana, and Arbitrum with base vs reward APY and IL risk flags.",
+      "details": [
+        "350 live DeFi pools on Base, Solana, and Arbitrum filtered for $100K+ TVL",
+        "Separates sustainable base APY from token-incentive reward APY plus 30-day APY mean",
+        "Includes stablecoin indicator, impermanent-loss risk flag, and single/multi-asset exposure"
+      ],
+      "file": "base-solana-arbitrum-top-pools-pack.zip",
+      "bytes": 39297,
+      "storage": "kv",
+      "sha256": "683e392e487d275a20422e4fa42bb1859ff708d22323cc3b7ac6dc65695b382b",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/base-solana-arbitrum-top-pools-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/base-solana-arbitrum-top-pools-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "github-top-security-devsecops-tools-pack",
+      "kind": "dataset",
+      "title": "GitHub Top Security, Audit & DevSecOps Tools Pack",
+      "category": "Security & DevSecOps",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/github-top-security-devsecops-tools-pack",
+      "summary": "250 top open-source security, smart-contract audit, pentesting, and DevSecOps GitHub repositories with stars, licenses, and activity.",
+      "details": [
+        "250 high-star open-source security, AppSec, pentesting, and DevSecOps repositories",
+        "Includes stars, forks, open issues, primary language, SPDX license, topics, and last push date",
+        "Clean metadata ready for security tooling catalogs, vendor research, and engineering evaluations"
+      ],
+      "file": "github-top-security-devsecops-tools-pack.zip",
+      "bytes": 67172,
+      "storage": "kv",
+      "sha256": "7dc468f42fba1029131c8b4ff7a5386f71d11e8e3eff892b3f11578f42ba3e08",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/github-top-security-devsecops-tools-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/github-top-security-devsecops-tools-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "github-top-rust-go-infra-projects-pack",
+      "kind": "dataset",
+      "title": "GitHub Top Rust & Go Cloud-Native Infrastructure Pack",
+      "category": "Developer Infrastructure",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/github-top-rust-go-infra-projects-pack",
+      "summary": "250 top open-source Rust and Go cloud-native, database, proxy, Kubernetes, and Web3 infrastructure projects on GitHub.",
+      "details": [
+        "250 leading Rust and Go systems and cloud-native infrastructure repositories",
+        "Structured star counts, forks, open issues, licenses, topics, and recent push timestamps",
+        "Ideal for infrastructure technology radar, developer-tools VC sourcing, and stack benchmarking"
+      ],
+      "file": "github-top-rust-go-infra-projects-pack.zip",
+      "bytes": 59197,
+      "storage": "kv",
+      "sha256": "7a051baa5fac12c8d4a696793f4ea16ba375125047c284d4bbc17baefdad006d",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/github-top-rust-go-infra-projects-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/github-top-rust-go-infra-projects-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "crates-io-top-rust-packages-pack",
+      "kind": "dataset",
+      "title": "crates.io Top 300 Rust Ecosystem Packages Pack",
+      "category": "Developer Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crates-io-top-rust-packages-pack",
+      "summary": "Top 300 Rust crates ranked by cumulative downloads with recent 90-day download velocity, versions, and repository links.",
+      "details": [
+        "300 most-downloaded Rust packages from crates.io with recent download velocity",
+        "Includes latest stable version, release timestamps, repository, homepage, and documentation URLs",
+        "Structured for dependency supply-chain audits, Rust ecosystem analytics, and tooling research"
+      ],
+      "file": "crates-io-top-rust-packages-pack.zip",
+      "bytes": 45456,
+      "storage": "kv",
+      "sha256": "57367b7b19b846a41551910831bbdb61354a886fb788cbb95fbcc218a06824c3",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crates-io-top-rust-packages-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crates-io-top-rust-packages-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "huggingface-top-spaces-ai-apps-pack",
+      "kind": "dataset",
+      "title": "Hugging Face Top 300 AI Spaces & Web Apps Pack",
+      "category": "AI & ML Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/huggingface-top-spaces-ai-apps-pack",
+      "summary": "300 most-liked AI web applications and interactive model demos on Hugging Face Spaces with SDK, hardware tier, and tags.",
+      "details": [
+        "300 top AI demos and web apps ranked by community likes on Hugging Face Spaces",
+        "Captures SDK (Gradio, Streamlit, Docker, Static), runtime stage, GPU/CPU hardware tier, and tags",
+        "Ready for AI product discovery, GPU inference demand analysis, and competitive tracking"
+      ],
+      "file": "huggingface-top-spaces-ai-apps-pack.zip",
+      "bytes": 22712,
+      "storage": "kv",
+      "sha256": "82c9fb24e6e11f15c429258ab6a4344ee9ecd7a8751b9935ea4d73f87a0e3375",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/huggingface-top-spaces-ai-apps-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/huggingface-top-spaces-ai-apps-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "arxiv-latest-ai-agent-papers-pack",
+      "kind": "dataset",
+      "title": "arXiv Latest AI, LLM & Machine Learning Papers Pack",
+      "category": "AI Research",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/arxiv-latest-ai-agent-papers-pack",
+      "summary": "250 latest cs.AI, cs.CL, and cs.LG research preprints from arXiv with normalized metadata, categories, PDF links, and abstracts.",
+      "details": [
+        "250 most recent AI, NLP/LLM, and ML research papers submitted to arXiv",
+        "Structured arXiv ID, title, author count, primary and secondary categories, and direct PDF URLs",
+        "Clean abstracts ready for RAG pipelines, literature reviews, and AI research monitoring"
+      ],
+      "file": "arxiv-latest-ai-agent-papers-pack.zip",
+      "bytes": 114674,
+      "storage": "kv",
+      "sha256": "da6f4d2e2ce4550246bb8509e286c15b2d2deedb7cd2ed45beaa4290ddd83094",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/arxiv-latest-ai-agent-papers-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/arxiv-latest-ai-agent-papers-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "cve-recent-critical-vulnerabilities-pack",
+      "kind": "dataset",
+      "title": "CISA KEV Recent Critical Exploited Vulnerabilities Pack",
+      "category": "Cybersecurity & Threat Intel",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/cve-recent-critical-vulnerabilities-pack",
+      "summary": "400 most recent CISA Known Exploited Vulnerabilities (KEV) with CVE IDs, affected vendors, ransomware flags, and remediation due dates.",
+      "details": [
+        "400 latest actively exploited CVEs from the official CISA KEV catalog",
+        "Includes affected vendor, product, CWE IDs, ransomware campaign usage flag, and remediation actions",
+        "Structured for SOC prioritization, patch-management SLAs, and vulnerability risk scoring"
+      ],
+      "file": "cve-recent-critical-vulnerabilities-pack.zip",
+      "bytes": 82347,
+      "storage": "kv",
+      "sha256": "de13cd7462ebd31fae23cae76d8085ddd521cf465848e94445558c307f8a3dd3",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/cve-recent-critical-vulnerabilities-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/cve-recent-critical-vulnerabilities-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "global-public-apis-directory-pack",
+      "kind": "dataset",
+      "title": "Global Public REST & OpenAPI Directory Pack",
+      "category": "Developer APIs",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/global-public-apis-directory-pack",
+      "summary": "400 recently updated documented public REST and OpenAPI specifications from APIs.guru with providers, categories, and spec URLs.",
+      "details": [
+        "400 documented public REST/OpenAPI APIs sorted by most recent spec update",
+        "Includes provider name, OpenAPI version, taxonomy categories, and direct Swagger/OpenAPI JSON links",
+        "Ready for AI agent tool-generation pipelines, MCP wrapper discovery, and API catalogs"
+      ],
+      "file": "global-public-apis-directory-pack.zip",
+      "bytes": 59163,
+      "storage": "kv",
+      "sha256": "ad277db674dd50a27d77b6be07aef1c39c041bed4ed86441a0cf454e5a05cca4",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/global-public-apis-directory-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/global-public-apis-directory-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "world-macro-countries-indicators-pack",
+      "kind": "dataset",
+      "title": "World Macro & Country Economic Indicators Pack",
+      "category": "Macro & Economics",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/world-macro-countries-indicators-pack",
+      "summary": "Latest World Bank macroeconomic indicators for 200+ countries: GDP, GDP per capita, inflation, population, internet penetration, and unemployment.",
+      "details": [
+        "217 sovereign countries and territories ranked by nominal GDP (USD) with aggregates removed",
+        "Combines 6 core World Bank indicators: GDP, GDP per capita, CPI inflation, population, internet %, and unemployment %",
+        "Normalized ISO2/ISO3 codes, region, and income-level classifications for instant BI joins"
+      ],
+      "file": "world-macro-countries-indicators-pack.zip",
+      "bytes": 24398,
+      "storage": "kv",
+      "sha256": "8f0826b00dd33f32b1561eaf113ec58d1cc7675ab390c8295b999aeb9b48fa79",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/world-macro-countries-indicators-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/world-macro-countries-indicators-pack?tx={txHash}&chain={chain}",
+      "rowCount": 217
+    }
+  ],
+  "scripts": [
+    {
+      "slug": "public-data-tools-bundle",
+      "kind": "script",
+      "title": "Public Data Tools: Python bundle",
+      "category": "Developer Scripts",
+      "priceUsd": 9,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/public-data-tools-bundle",
+      "summary": "Five Python command line tools: YouTube transcripts, Apple App Store reviews, Google Play reviews, Google News headlines and public Telegram channel posts.",
+      "details": [
+        "One command line runner for all five tools",
+        "JSON or CSV output",
+        "Reviewer names are not collected; emails and phone numbers in Telegram posts are masked"
+      ],
+      "file": "public-data-tools-python.zip",
+      "bytes": 16023,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/public-data-tools-bundle",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/public-data-tools-bundle?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.10 or newer, plus the packages in requirements.txt"
+    },
+    {
+      "slug": "ats-jobs-exporter",
+      "kind": "script",
+      "title": "Greenhouse, Lever and Ashby Jobs Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 8,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/ats-jobs-exporter",
+      "summary": "Exports public job postings from company career boards on Greenhouse, Lever and Ashby.",
+      "details": [
+        "Several boards and providers in one run",
+        "Filters by keyword, location, department, remote and date",
+        "Compensation when published, optional plain-text descriptions"
+      ],
+      "file": "ats-jobs-exporter.zip",
+      "bytes": 5592,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/ats-jobs-exporter",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/ats-jobs-exporter?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.9 or newer, standard library only"
+    },
+    {
+      "slug": "steam-game-reviews",
+      "kind": "script",
+      "title": "Steam Game Reviews Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 7,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/steam-game-reviews",
+      "summary": "Downloads public Steam user reviews for any game, by app id, store URL or name, with filters for sort order, positive or negative reviews, language and date.",
+      "details": [
+        "Review text, recommendation, language, dates, helpful votes and playtime",
+        "Summary row with review score and positive/negative totals",
+        "Uses Valve's current public review API",
+        "Includes example output files"
+      ],
+      "file": "steam-game-reviews.zip",
+      "bytes": 15484,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/steam-game-reviews",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/steam-game-reviews?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.10 or newer, standard library only"
+    },
+    {
+      "slug": "substack-posts-exporter",
+      "kind": "script",
+      "title": "Substack Posts Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 7,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/substack-posts-exporter",
+      "summary": "Exports the public post archive of any Substack publication, including custom domains.",
+      "details": [
+        "Sort by newest, top or community",
+        "Keyword, audience and date filters",
+        "Title, subtitle, date, word count, reactions, comments, URL and excerpt"
+      ],
+      "file": "substack-posts-exporter.zip",
+      "bytes": 4741,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/substack-posts-exporter",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/substack-posts-exporter?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.9 or newer, standard library only"
+    },
+    {
+      "slug": "hacker-news-exporter",
+      "kind": "script",
+      "title": "Hacker News Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 6,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/hacker-news-exporter",
+      "summary": "Exports Hacker News stories, comments, front-page lists and monthly \"Who is hiring?\" job posts.",
+      "details": [
+        "Search with date, points and tag filters",
+        "All comments of a story as a flat list",
+        "Hiring posts with company, remote and visa flags",
+        "Includes example output files"
+      ],
+      "file": "hacker-news-exporter.zip",
+      "bytes": 35503,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/hacker-news-exporter",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/hacker-news-exporter?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.10 or newer, standard library only"
+    }
+  ],
+  "products": [
+    {
+      "slug": "api-key-starter",
+      "kind": "apikey",
+      "title": "Prepaid API Key + Hosted MCP: Starter",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-starter",
+      "summary": "25,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 90 days.",
+      "details": [
+        "Instant API key delivery (pdt_...) upon on-chain confirmation",
+        "Works with Cursor, Claude Desktop, Windsurf, and standard HTTP clients",
+        "Covers all 16 endpoints: crypto intel, weather, news, Steam, HN, ATS jobs, Substack, App Store, Google Play, Telegram",
+        "No subscription, no card, no bank account required"
+      ],
+      "scope": "trading-intel",
+      "credits": 25000,
+      "validDays": 90,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "api-key-pro",
+      "kind": "apikey",
+      "title": "Prepaid API Key + Hosted MCP: Pro",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-pro",
+      "summary": "75,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 180 days.",
+      "details": [
+        "3x the call volume of Starter at $0.00065 per call",
+        "Instant pdt_... key + ready-to-paste mcp.json and curl snippet",
+        "Remaining credit balance returned in X-Credits-Remaining response header"
+      ],
+      "scope": "trading-intel",
+      "credits": 75000,
+      "validDays": 180,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "api-key-team",
+      "kind": "apikey",
+      "title": "Prepaid API Key + Hosted MCP: Team",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-team",
+      "summary": "250,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 365 days.",
+      "details": [
+        "High-volume tier for automated pipelines and agent fleets ($0.00040 per call)",
+        "One-year validity with instant on-chain provisioning across 6 EVM chains",
+        "Compatible with Authorization: Bearer pdt_... and X-API-Key headers"
+      ],
+      "scope": "trading-intel",
+      "credits": 250000,
+      "validDays": 365,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "pro-audit-starter",
+      "kind": "apikey",
+      "title": "Pro Audit & Enrichment API Key + MCP: Starter",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-starter",
+      "summary": "250 live calls across Domain Security Audit, Deep Token Audit, B2B Company Enrichment, and x402 Endpoint Audit (REST + Hosted MCP). Valid for 90 days.",
+      "details": [
+        "Effective $0.156/call vs $0.25-$0.50 pay-per-call x402 pricing",
+        "Instant pdt_... API key + ready-to-paste mcp.json for x402-pro-audit /mcp",
+        "Covers DNSSEC/SPF/DMARC/headers audit, GoPlus+Honeypot+DexScreener+Sourcify token audit, and company tech-stack enrichment",
+        "No subscription, no card, no bank account required"
+      ],
+      "scope": "pro-audit",
+      "credits": 250,
+      "validDays": 90,
+      "mcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "pro-audit-growth",
+      "kind": "apikey",
+      "title": "Pro Audit & Enrichment API Key + MCP: Growth",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 69,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-growth",
+      "summary": "750 live calls across all 4 Pro Audit & Company Enrichment REST + Hosted MCP endpoints. Valid for 180 days.",
+      "details": [
+        "3x the call volume of Starter at $0.092/call",
+        "Instant on-chain provisioning across 6 EVM chains (USDC/USDT)",
+        "Remaining credit balance returned in X-Credits-Remaining response header"
+      ],
+      "scope": "pro-audit",
+      "credits": 750,
+      "validDays": 180,
+      "mcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "pro-audit-agency",
+      "kind": "apikey",
+      "title": "Pro Audit & Enrichment API Key + MCP: Agency",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-agency",
+      "summary": "2,000 live calls across all 4 Pro Audit & Company Enrichment REST + Hosted MCP endpoints. Valid for 365 days.",
+      "details": [
+        "High-volume tier for security teams, lead enrichment pipelines, and agent fleets ($0.049/call)",
+        "One-year validity with Authorization: Bearer pdt_... and X-API-Key header support",
+        "Works with Cursor, Claude Desktop, Windsurf, and standard HTTP clients"
+      ],
+      "scope": "pro-audit",
+      "credits": 2000,
+      "validDays": 365,
+      "mcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "all-access-api-key",
+      "kind": "apikey",
+      "title": "All-Access API Key + Both Hosted MCP Servers",
+      "category": "API Keys & Hosted MCP",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/all-access-api-key",
+      "summary": "100,000 live calls across BOTH x402-trading-intel (16 public data & crypto endpoints + /mcp) AND x402-pro-audit (4 domain security, token audit & B2B enrichment endpoints + /mcp). Valid for 365 days.",
+      "details": [
+        "One pdt_... key unlocks all 20 REST endpoints and both Hosted Remote MCP servers",
+        "Instant mcp.json containing both public-data-tools and pro-audit-enrichment servers",
+        "Ideal for full-stack AI agent fleets, security + market research pipelines, and teams",
+        "Valid for 365 days with no subscription, card, or bank account required"
+      ],
+      "scope": "all",
+      "credits": 100000,
+      "validDays": 365,
+      "mcpEndpoint": "https://x402-trading-intel.ibrahimates146.workers.dev/mcp",
+      "proAuditMcpEndpoint": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    },
+    {
+      "slug": "complete-datasets-vault",
+      "kind": "vault",
+      "title": "Complete 37-Dataset Vault (All Ready-to-Use Datasets)",
+      "category": "Dataset Bundle",
+      "priceUsd": 99,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/complete-datasets-vault",
+      "summary": "Unlock instant direct downloads for ALL 37 ready-to-use CSV + JSON datasets in one payment ($1,623 combined individual value for $99 — save $1,524 / 93%).",
+      "details": [
+        "Includes all 37 datasets (14,040+ verified live rows): DeFi, Stablecoins, Perps, RWA, Web3 Hacks, CVE Security, AI Models/Datasets/Papers, GitHub/PyPI/npm/Crates benchmarks, Global Remote & Funded Tech Hiring, Prediction Markets, Gaming, and Macro",
+        "One transaction unlocks direct zip downloads for every dataset immediately",
+        "All datasets collected live on 2026-12-21; 100% public, anonymized, PII-safe data"
+      ],
+      "includesDatasets": [
+        "ai-tech-hiring-pack",
+        "crypto-wallet-reviews-pack",
+        "steam-games-reviews-pack",
+        "defi-protocols-tvl-yields-pack",
+        "b2b-ai-saas-companies-enriched-pack",
+        "x402-mcp-ecosystem-benchmark-pack",
+        "web3-hacks-exploits-security-pack",
+        "ai-agents-mcp-github-benchmark-pack",
+        "crypto-derivatives-funding-venues-pack",
+        "funded-tech-ai-hiring-expanded-pack",
+        "stablecoins-market-supply-chains-pack",
+        "defi-hacks-exploits-postmortems-pack",
+        "defi-fees-revenue-protocols-pack",
+        "dex-volumes-chains-benchmark-pack",
+        "crypto-bridges-crosschain-volume-pack",
+        "huggingface-top-open-llms-pack",
+        "huggingface-top-datasets-benchmark-pack",
+        "pypi-top-ai-data-packages-pack",
+        "npm-top-typescript-dev-packages-pack",
+        "indie-saas-hn-launches-pack",
+        "remote-engineering-jobs-global-pack",
+        "top-crypto-coins-market-metrics-pack",
+        "prediction-markets-polymarket-pack",
+        "steam-top-indie-games-benchmarks-pack",
+        "l2-chains-ecosystem-benchmark-pack",
+        "crypto-treasuries-corporate-holdings-pack",
+        "defi-options-perps-aggregators-pack",
+        "crypto-rwa-oracles-staking-protocols-pack",
+        "base-solana-arbitrum-top-pools-pack",
+        "github-top-security-devsecops-tools-pack",
+        "github-top-rust-go-infra-projects-pack",
+        "crates-io-top-rust-packages-pack",
+        "huggingface-top-spaces-ai-apps-pack",
+        "arxiv-latest-ai-agent-papers-pack",
+        "cve-recent-critical-vulnerabilities-pack",
+        "global-public-apis-directory-pack",
+        "world-macro-countries-indicators-pack"
+      ],
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/complete-datasets-vault",
+      "rowCount": 14040
+    },
+    {
+      "slug": "ai-tech-hiring-pack",
+      "kind": "dataset",
+      "title": "AI & Tech Hiring Dataset (CSV + JSON)",
+      "category": "Tech Hiring & Talent",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/ai-tech-hiring-pack",
+      "summary": "Fresh structured snapshot of 1,112 live open roles across 10 leading AI and tech companies (Stripe, OpenAI, Anthropic, Scale AI, Databricks, Figma, Cloudflare, Perplexity, Linear, Palantir).",
+      "details": [
+        "Collected from public Greenhouse, Ashby, and Lever career boards on 2026-12-21",
+        "Includes company, provider, role title, location, department, remote flag, timestamp, and direct URL",
+        "Emails and phone numbers masked; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "ai-tech-hiring-pack.zip",
+      "bytes": 84570,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/ai-tech-hiring-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/ai-tech-hiring-pack?tx={txHash}&chain={chain}",
+      "rowCount": 1112
+    },
+    {
+      "slug": "crypto-wallet-reviews-pack",
+      "kind": "dataset",
+      "title": "Crypto Wallet & Exchange App Reviews Dataset (CSV + JSON)",
+      "category": "Crypto Market Intelligence",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-wallet-reviews-pack",
+      "summary": "910 anonymized Apple App Store (iOS) and Google Play (Android) user reviews for MetaMask, Coinbase, Phantom, Trust Wallet, and Kraken.",
+      "details": [
+        "Collected on 2026-12-21 for product research, support triage, and sentiment analysis",
+        "Includes app, platform (ios/android), star rating, title, review text, app version, and date",
+        "Reviewer names and identities stripped; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "crypto-wallet-reviews-pack.zip",
+      "bytes": 135648,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-wallet-reviews-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-wallet-reviews-pack?tx={txHash}&chain={chain}",
+      "rowCount": 910
+    },
+    {
+      "slug": "steam-games-reviews-pack",
+      "kind": "dataset",
+      "title": "Steam Games User Reviews Dataset (CSV + JSON)",
+      "category": "Gaming & Steam Analytics",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/steam-games-reviews-pack",
+      "summary": "599 anonymized English Steam user reviews across six popular games (Hades, Dota 2, Balatro, Hollow Knight, Stardew Valley, Counter-Strike 2).",
+      "details": [
+        "Collected from Valve's public review API on 2026-12-21",
+        "Includes game name, app ID, recommendation boolean, playtime hours, helpful votes, date, and review text",
+        "Steam user IDs excluded; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "steam-games-reviews-pack.zip",
+      "bytes": 67042,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/steam-games-reviews-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/steam-games-reviews-pack?tx={txHash}&chain={chain}",
+      "rowCount": 599
+    },
+    {
+      "slug": "defi-protocols-tvl-yields-pack",
+      "kind": "dataset",
+      "title": "DeFi Protocols TVL & Yield Pools Dataset (CSV + JSON)",
+      "category": "DeFi & Yields",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-protocols-tvl-yields-pack",
+      "summary": "Live DeFiLlama snapshot of the top 350 non-CEX DeFi protocols by TVL plus the top 200 high-liquidity yield pools (TVL >= $1M) across Ethereum, Base, Arbitrum, Optimism, Polygon, Solana, and BSC.",
+      "details": [
+        "Protocols file: TVL, 1d/7d changes, market cap, chain presence, audit count, website, X handle, and GitHub org",
+        "Yield pools file: chain, project, token symbol, TVL, base vs reward APY split, stablecoin flag, and IL risk",
+        "Collected live on 2026-12-21; delivered as CSV, JSON, and README schema"
+      ],
+      "file": "defi-protocols-tvl-yields-pack.zip",
+      "bytes": 61507,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-protocols-tvl-yields-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-protocols-tvl-yields-pack?tx={txHash}&chain={chain}",
+      "rowCount": 550
+    },
+    {
+      "slug": "b2b-ai-saas-companies-enriched-pack",
+      "kind": "dataset",
+      "title": "B2B AI, DevTools & Crypto Companies Enriched Dataset (CSV + JSON)",
+      "category": "SaaS & Startup Intelligence",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/b2b-ai-saas-companies-enriched-pack",
+      "summary": "Live technical and security dossier of 161 leading AI, DevTools, Cloud/Infra, Fintech, and Crypto companies: email workspace provider, CDN/WAF, detected tech stack, SaaS verifications, security score (0-100), and HN mentions.",
+      "details": [
+        "Collected live on 2026-12-21 via public DNS-over-HTTPS (MX/TXT/DMARC/DNSSEC), HTTPS headers, and HN Algolia index",
+        "Built for B2B tech-stack targeting, security prospecting, and market intelligence",
+        "100% public company signals only; zero personal emails, phones, or private PII"
+      ],
+      "file": "b2b-ai-saas-companies-enriched-pack.zip",
+      "bytes": 16904,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/b2b-ai-saas-companies-enriched-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/b2b-ai-saas-companies-enriched-pack?tx={txHash}&chain={chain}",
+      "rowCount": 161
+    },
+    {
+      "slug": "x402-mcp-ecosystem-benchmark-pack",
+      "kind": "dataset",
+      "title": "x402 Paid Agent API Ecosystem Benchmark Dataset (CSV + JSON)",
+      "category": "AI & MCP Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/x402-mcp-ecosystem-benchmark-pack",
+      "summary": "Live market intelligence snapshot of 400 x402 paid-API services plus a category-level pricing summary covering endpoint counts, minimum call prices, uptime, latency, compliance grades, and networks.",
+      "details": [
+        "Collected live from x402-list.com public index on 2026-12-21",
+        "Includes x402_services_benchmark.csv/.json and x402_category_summary.csv with median and average call pricing",
+        "Built for AI agent builders, x402 API publishers, and researchers benchmarking pricing and competition"
+      ],
+      "file": "x402-mcp-ecosystem-benchmark-pack.zip",
+      "bytes": 116504,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/x402-mcp-ecosystem-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/x402-mcp-ecosystem-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "web3-hacks-exploits-security-pack",
+      "kind": "dataset",
+      "title": "Web3 & DeFi Hacks, Exploits & Security Incidents Dataset (CSV + JSON)",
+      "category": "Web3 Security",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/web3-hacks-exploits-security-pack",
+      "summary": "Live DeFiLlama database of the 450 most recent Web3 and DeFi hacks and exploits (through 2026-12-19) plus a 62-vector attack-technique loss summary CSV.",
+      "details": [
+        "Includes incident date, protocol, USD amount lost, classification, attack technique, target type, bridge flag, returned funds, chains, and source URL",
+        "Includes attack_techniques_summary.csv aggregating incident count, total USD lost, and average loss per attack vector",
+        "Built for smart contract auditors, DeFi risk teams, security researchers, and insurance analysts"
+      ],
+      "file": "web3-hacks-exploits-security-pack.zip",
+      "bytes": 22112,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/web3-hacks-exploits-security-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/web3-hacks-exploits-security-pack?tx={txHash}&chain={chain}",
+      "rowCount": 450
+    },
+    {
+      "slug": "ai-agents-mcp-github-benchmark-pack",
+      "kind": "dataset",
+      "title": "Top 280 AI Agent, MCP & LLM Framework GitHub Benchmark (CSV + JSON)",
+      "category": "AI & MCP Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/ai-agents-mcp-github-benchmark-pack",
+      "summary": "Live benchmark of the top 280 deduplicated open-source AI Agent, Model Context Protocol (MCP), and LLM framework repositories ranked by GitHub stars.",
+      "details": [
+        "Includes repo full name, stars, forks, open issues, primary language, SPDX license, topics, created/pushed dates, homepage, and description",
+        "Collected live from GitHub public search API on 2026-12-21",
+        "Built for AI engineering leaders, VC/market researchers, and developer tool builders tracking open-source momentum"
+      ],
+      "file": "ai-agents-mcp-github-benchmark-pack.zip",
+      "bytes": 76608,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/ai-agents-mcp-github-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/ai-agents-mcp-github-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 280
+    },
+    {
+      "slug": "crypto-derivatives-funding-venues-pack",
+      "kind": "dataset",
+      "title": "Multi-Venue Crypto Perpetuals Funding, OI & Protocol Fees Dataset (CSV + JSON)",
+      "category": "DeFi & Trading",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-derivatives-funding-venues-pack",
+      "summary": "Live cross-venue snapshot of 320 active crypto perpetual futures markets across Hyperliquid, Bybit, OKX, and dYdX v4 (normalized annualized funding %, OI, 24h volume) plus 120 top DeFi protocols by 24h/30d fees.",
+      "details": [
+        "Includes crypto_perps_funding_oi.csv/.json with 1h/8h funding normalized to annualized_funding_pct for carry and basis comparison",
+        "Includes defi_protocol_fees_leaderboard.csv covering 24h, 7d, and 30d protocol fee generation across chains",
+        "Collected live on 2026-12-21 from public keyless exchange and DeFiLlama APIs"
+      ],
+      "file": "crypto-derivatives-funding-venues-pack.zip",
+      "bytes": 23091,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-derivatives-funding-venues-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-derivatives-funding-venues-pack?tx={txHash}&chain={chain}",
+      "rowCount": 320
+    },
+    {
+      "slug": "funded-tech-ai-hiring-expanded-pack",
+      "kind": "dataset",
+      "title": "Expanded Funded AI, Crypto & DevTools Active Hiring Dataset (CSV + JSON)",
+      "category": "Tech Hiring & Talent",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/funded-tech-ai-hiring-expanded-pack",
+      "summary": "739 live open roles across 16 fast-growing funded AI, Crypto, Security, Infra, and DevTools companies (Coinbase, Vercel, Datadog, Grafana Labs, Tailscale, Cohere, ElevenLabs, Replit, Vanta, Harvey, Supabase, PostHog, Modal, LangChain, Phantom, Render) plus a hiring-velocity summary CSV.",
+      "details": [
+        "100% distinct from the 10-company starter hiring pack (zero overlapping companies)",
+        "Prioritizes engineering, AI/ML, product, and security roles; includes company_hiring_velocity.csv with total open, remote, and technical role counts",
+        "Collected live on 2026-12-21 from public Greenhouse and Ashby JSON career boards; emails masked"
+      ],
+      "file": "funded-tech-ai-hiring-expanded-pack.zip",
+      "bytes": 52746,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/funded-tech-ai-hiring-expanded-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/funded-tech-ai-hiring-expanded-pack?tx={txHash}&chain={chain}",
+      "rowCount": 739
+    },
+    {
+      "slug": "stablecoins-market-supply-chains-pack",
+      "kind": "dataset",
+      "title": "Stablecoins Market Supply & Multi-Chain Distribution Pack",
+      "category": "DeFi & Stablecoins",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/stablecoins-market-supply-chains-pack",
+      "summary": "Live circulating supply, peg mechanisms, 1d/7d/30d supply shifts, and chain distribution for top stablecoins.",
+      "details": [
+        "350 active stablecoins ranked by circulating USD supply with live prices",
+        "Includes 1-day, 7-day, and 30-day supply change percentages and peg mechanisms",
+        "Multi-chain deployment footprint across Ethereum, Tron, Solana, Base, Arbitrum, and L2s"
+      ],
+      "file": "stablecoins-market-supply-chains-pack.zip",
+      "bytes": 43449,
+      "storage": "kv",
+      "sha256": "fb6c528a2fa2f4682d8ee1665c9e00f8f01156d1529d87b65e97c30c6b982e37",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/stablecoins-market-supply-chains-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/stablecoins-market-supply-chains-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "defi-hacks-exploits-postmortems-pack",
+      "kind": "dataset",
+      "title": "DeFi Hacks, Exploits & Security Postmortems Pack",
+      "category": "Web3 Security",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-hacks-exploits-postmortems-pack",
+      "summary": "500 documented DeFi and bridge security exploits with USD losses, attack vectors, classifications, and source links.",
+      "details": [
+        "500 most recent documented DeFi and cross-chain exploits sorted chronologically",
+        "Structured attack technique, root-cause classification, target type, and recovered funds",
+        "Ready for smart-contract audit checklists, risk models, and security research reports"
+      ],
+      "file": "defi-hacks-exploits-postmortems-pack.zip",
+      "bytes": 23802,
+      "storage": "kv",
+      "sha256": "c7a4151e90c09f2990e9841e0542d5bd1e11c6bfef82cca94147da4d7b09ac79",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-hacks-exploits-postmortems-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-hacks-exploits-postmortems-pack?tx={txHash}&chain={chain}",
+      "rowCount": 500
+    },
+    {
+      "slug": "defi-fees-revenue-protocols-pack",
+      "kind": "dataset",
+      "title": "DeFi Protocol Fees & On-Chain Revenue Pack",
+      "category": "DeFi & On-Chain Revenue",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-fees-revenue-protocols-pack",
+      "summary": "Top 350 fee-generating crypto protocols ranked by 30-day on-chain fees with 24h, 7d, 1y, and all-time totals.",
+      "details": [
+        "Top 350 revenue-producing protocols across DEXs, lending, perps, L1/L2s, and infra",
+        "Multi-horizon fee metrics (24h, 7d, 30d, 1y, all-time) plus momentum percentages",
+        "Clean CSV and JSON schema ready for valuation multiples and fundamental screening"
+      ],
+      "file": "defi-fees-revenue-protocols-pack.zip",
+      "bytes": 46536,
+      "storage": "kv",
+      "sha256": "5af170b34f37ed896a4080cc43f09d62f9df52de48a2ba1757f797c7ac08dafd",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-fees-revenue-protocols-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-fees-revenue-protocols-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "dex-volumes-chains-benchmark-pack",
+      "kind": "dataset",
+      "title": "DEX Trading Volumes & Multi-Chain Benchmark Pack",
+      "category": "DeFi & DEX Markets",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/dex-volumes-chains-benchmark-pack",
+      "summary": "Top 300 decentralized exchanges ranked by 30-day trading volume with 24h, 7d, 1y, and chain coverage.",
+      "details": [
+        "Top 300 active DEX venues with 24h, 7d, 30d, 1y, and cumulative volume in USD",
+        "Includes 1d, 7d, and 30d volume growth rates and multi-chain deployment counts",
+        "Ideal for liquidity routing, market-share tracking, and token launch venue selection"
+      ],
+      "file": "dex-volumes-chains-benchmark-pack.zip",
+      "bytes": 41248,
+      "storage": "kv",
+      "sha256": "929f7eb63a314a95164a6cd4bb92c3f6d1b9d746c3de82531c9ce04feb7f1260",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/dex-volumes-chains-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/dex-volumes-chains-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "crypto-bridges-crosschain-volume-pack",
+      "kind": "dataset",
+      "title": "Crypto Bridges & Cross-Chain Volume Benchmark Pack",
+      "category": "Cross-Chain Infrastructure",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-bridges-crosschain-volume-pack",
+      "summary": "300+ cross-chain bridges, canonical bridges, and bridge aggregators with TVL, aggregator volumes, and chain footprints.",
+      "details": [
+        "320 bridge and cross-chain protocols combining locked TVL and aggregator volume",
+        "Covers canonical L2 bridges, third-party messaging bridges, and routing aggregators",
+        "Structured chain counts, 1d/7d shifts, and official protocol URLs"
+      ],
+      "file": "crypto-bridges-crosschain-volume-pack.zip",
+      "bytes": 30948,
+      "storage": "kv",
+      "sha256": "9faf5d9f5690d07fd717f5cecd330757eaec83c9fb91b6936bbd5a68da2a04a9",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-bridges-crosschain-volume-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-bridges-crosschain-volume-pack?tx={txHash}&chain={chain}",
+      "rowCount": 320
+    },
+    {
+      "slug": "huggingface-top-open-llms-pack",
+      "kind": "dataset",
+      "title": "Hugging Face Top 300 Open AI Models Benchmark Pack",
+      "category": "AI & Open Models",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/huggingface-top-open-llms-pack",
+      "summary": "Top 300 most-downloaded open AI models on Hugging Face with 30-day downloads, likes, pipeline tasks, and licenses.",
+      "details": [
+        "Top 300 open-weight models ranked by real 30-day download velocity",
+        "Structured pipeline task tags, ML framework/library, license, and gated-access status",
+        "Direct Hugging Face model URLs and organization attribution for AI infra benchmarking"
+      ],
+      "file": "huggingface-top-open-llms-pack.zip",
+      "bytes": 40138,
+      "storage": "kv",
+      "sha256": "2571f22f76d90ccb2e09f9b423744126ff4435a2a3d3cb3351a93822e48770b0",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/huggingface-top-open-llms-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/huggingface-top-open-llms-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "huggingface-top-datasets-benchmark-pack",
+      "kind": "dataset",
+      "title": "Hugging Face Top 300 AI Training & Eval Datasets Pack",
+      "category": "AI Training Datasets",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/huggingface-top-datasets-benchmark-pack",
+      "summary": "Top 300 most-downloaded public AI training and evaluation datasets with download counts, task categories, and licenses.",
+      "details": [
+        "Top 300 public AI datasets ranked by 30-day Hugging Face Hub downloads",
+        "Extracted task categories, license tags, gated flags, and last-modified timestamps",
+        "Ready for ML dataset discovery, compliance reviews, and benchmark curation"
+      ],
+      "file": "huggingface-top-datasets-benchmark-pack.zip",
+      "bytes": 37642,
+      "storage": "kv",
+      "sha256": "1cae52db246e8b444e93ae96d7e04a803403ae15eda1afc2b1f3ded7f8e2c73a",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/huggingface-top-datasets-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/huggingface-top-datasets-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "pypi-top-ai-data-packages-pack",
+      "kind": "dataset",
+      "title": "PyPI Top 200 AI, Data & Python Dev Packages Pack",
+      "category": "Developer & Python Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/pypi-top-ai-data-packages-pack",
+      "summary": "200 high-adoption Python AI, ML, data engineering, and API packages with 30-day download counts, versions, and licenses.",
+      "details": [
+        "200 core Python AI, ML, data, scraping, and backend packages with 30-day PyPI downloads",
+        "Live-enriched from PyPI JSON API with latest versions, Python version constraints, and licenses",
+        "Zero personal PII (maintainer emails stripped) with clean repository and PyPI URLs"
+      ],
+      "file": "pypi-top-ai-data-packages-pack.zip",
+      "bytes": 25461,
+      "storage": "kv",
+      "sha256": "33045a741052dddb097f110ebfad93dfe4d611b40bc1a8ab8eea0d3af8d9b3ca",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/pypi-top-ai-data-packages-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/pypi-top-ai-data-packages-pack?tx={txHash}&chain={chain}",
+      "rowCount": 200
+    },
+    {
+      "slug": "npm-top-typescript-dev-packages-pack",
+      "kind": "dataset",
+      "title": "npm Top 300 TypeScript, AI, MCP & Web3 Packages Pack",
+      "category": "Developer & TypeScript Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/npm-top-typescript-dev-packages-pack",
+      "summary": "300 high-scoring npm packages across TypeScript AI, MCP SDKs, Web3, and CLI devtools with quality and popularity scores.",
+      "details": [
+        "300 deduplicated npm packages across AI, MCP, Web3, and TypeScript developer tooling",
+        "Includes npm registry final, popularity, quality, and maintenance sub-scores",
+        "Maintainer counts, release timestamps, and repository links with zero personal PII"
+      ],
+      "file": "npm-top-typescript-dev-packages-pack.zip",
+      "bytes": 57032,
+      "storage": "kv",
+      "sha256": "fd7796033dfbca88dc1d25794e5789b69b06c1361cbce5f2bd71c232a468535a",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/npm-top-typescript-dev-packages-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/npm-top-typescript-dev-packages-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "indie-saas-hn-launches-pack",
+      "kind": "dataset",
+      "title": "High-Engagement Indie SaaS & Show HN Launches Pack (2025-2026)",
+      "category": "SaaS & Startup Intelligence",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/indie-saas-hn-launches-pack",
+      "summary": "350 high-engagement 2025-2026 Show HN product launches with points, comment counts, launch domains, and discussion links.",
+      "details": [
+        "350 verified 2025-2026 Show HN launches with external product URLs ranked by points",
+        "Clean extracted product domains, community engagement metrics, and launch timestamps",
+        "Built for seed investors, B2B SaaS founders, and product-market-fit research"
+      ],
+      "file": "indie-saas-hn-launches-pack.zip",
+      "bytes": 53556,
+      "storage": "kv",
+      "sha256": "6e3ce292c23de09538ef9ea155038c790ba5e83fafafcafae32f67655af3ba37",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/indie-saas-hn-launches-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/indie-saas-hn-launches-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "remote-engineering-jobs-global-pack",
+      "kind": "dataset",
+      "title": "Global Remote Engineering & Tech Jobs Pack",
+      "category": "Tech Hiring & Talent",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/remote-engineering-jobs-global-pack",
+      "summary": "400 live global remote and European tech job postings with company names, roles, tags, locations, and direct URLs.",
+      "details": [
+        "400 live tech, software, AI, and product job postings from Remotive and Arbeitnow",
+        "Structured company names, remote flags, skill tags, salary strings where disclosed, and dates",
+        "Zero personal PII; ready for recruiting agencies, HR-tech benchmarks, and hiring-signal feeds"
+      ],
+      "file": "remote-engineering-jobs-global-pack.zip",
+      "bytes": 50795,
+      "storage": "kv",
+      "sha256": "12b45a2b4d1c88641a87c6bf9b642a70a29461ff3c76a72ebf9f0d3a3a07f89d",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/remote-engineering-jobs-global-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/remote-engineering-jobs-global-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "top-crypto-coins-market-metrics-pack",
+      "kind": "dataset",
+      "title": "Top 250 Cryptocurrencies Market & Supply Metrics Pack",
+      "category": "Crypto Market Intelligence",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/top-crypto-coins-market-metrics-pack",
+      "summary": "Top 250 cryptocurrencies by market cap with live price, FDV, 24h volume, ATH drawdown, and circulating vs. max supply.",
+      "details": [
+        "Top 250 crypto assets ranked by market capitalization with live USD pricing",
+        "Includes FDV, volume-to-market-cap inputs, ATH distance, and supply overhang ratios",
+        "Clean flat CSV and JSON ready for quant screens, portfolio analytics, and backtesting"
+      ],
+      "file": "top-crypto-coins-market-metrics-pack.zip",
+      "bytes": 34579,
+      "storage": "kv",
+      "sha256": "7a50beac0ac2a658a38d4160cd9f7ba4e379fc7391f19e9fcf2ab2ead2c06936",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/top-crypto-coins-market-metrics-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/top-crypto-coins-market-metrics-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "prediction-markets-polymarket-pack",
+      "kind": "dataset",
+      "title": "Polymarket Top 300 Active Prediction Markets Pack",
+      "category": "Prediction Markets & Quant",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/prediction-markets-polymarket-pack",
+      "summary": "Top 300 active Polymarket prediction markets ranked by volume with implied outcome probabilities, liquidity, and end dates.",
+      "details": [
+        "300 active prediction markets ordered by cumulative USD trading volume",
+        "Live implied outcome prices, 24h volume, orderbook liquidity, and resolution dates",
+        "High-signal event-probability snapshot for quant desks, newsrooms, and AI forecasting agents"
+      ],
+      "file": "prediction-markets-polymarket-pack.zip",
+      "bytes": 52437,
+      "storage": "kv",
+      "sha256": "f97868a505fdda211972dce44b29a236fac1e1395df52477e6fca124023ab6af",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/prediction-markets-polymarket-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/prediction-markets-polymarket-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "steam-top-indie-games-benchmarks-pack",
+      "kind": "dataset",
+      "title": "Steam Top Games & Indie Benchmarks Pack",
+      "category": "Gaming & Steam Analytics",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/steam-top-indie-games-benchmarks-pack",
+      "summary": "350 top Steam and indie titles with estimated owner bands, review ratios, concurrent players, playtime, and pricing.",
+      "details": [
+        "350 top-performing Steam and indie games ranked by total player review volume",
+        "Includes estimated owner brackets, positive review %, CCU, median playtime, and pricing",
+        "Built for game publishers, indie studios, pricing analysts, and gaming-sector investors"
+      ],
+      "file": "steam-top-indie-games-benchmarks-pack.zip",
+      "bytes": 45270,
+      "storage": "kv",
+      "sha256": "34d70d294f99dab7b802efebd677b3b8845b70d93f619b6d202e886470843879",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/steam-top-indie-games-benchmarks-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/steam-top-indie-games-benchmarks-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "l2-chains-ecosystem-benchmark-pack",
+      "kind": "dataset",
+      "title": "L1 & L2 Blockchain Ecosystems Master Benchmark Pack",
+      "category": "L1/L2 Chain Benchmarks",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/l2-chains-ecosystem-benchmark-pack",
+      "summary": "350 L1 and L2 blockchains combining TVL, stablecoin supply, DEX volumes, fee revenue, and active protocol counts.",
+      "details": [
+        "350 L1 and L2 chains merged across TVL, stablecoin liquidity, DEX volume, and fees",
+        "Single master table linking native chain IDs, token symbols, and ecosystem protocol counts",
+        "Built for ecosystem researchers, infrastructure BD teams, and multi-chain deployment planning"
+      ],
+      "file": "l2-chains-ecosystem-benchmark-pack.zip",
+      "bytes": 33747,
+      "storage": "kv",
+      "sha256": "18364a7a294392b7233cdda9c3851673b0bc0d821fd46e5e3f20c24bc0102190",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/l2-chains-ecosystem-benchmark-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/l2-chains-ecosystem-benchmark-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "crypto-treasuries-corporate-holdings-pack",
+      "kind": "dataset",
+      "title": "Corporate Crypto Treasuries & Institutional Reserves Pack",
+      "category": "DeFi & Treasuries",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-treasuries-corporate-holdings-pack",
+      "summary": "Public company Bitcoin and Ethereum treasury holdings alongside institutional exchange and on-chain reserve balances in USD.",
+      "details": [
+        "332 public corporate BTC/ETH treasuries, institutional CEX reserves, and reserve protocols",
+        "Includes token holdings, entry cost basis vs current USD valuation, and percentage of circulating supply",
+        "Combines CoinGecko corporate treasury disclosures with live DeFiLlama reserve balances"
+      ],
+      "file": "crypto-treasuries-corporate-holdings-pack.zip",
+      "bytes": 26473,
+      "storage": "kv",
+      "sha256": "078cb758561e58290f30e0a8652f2bb3e5230ca2cf7ec5454af64fbcbb8983b1",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-treasuries-corporate-holdings-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-treasuries-corporate-holdings-pack?tx={txHash}&chain={chain}",
+      "rowCount": 332
+    },
+    {
+      "slug": "defi-options-perps-aggregators-pack",
+      "kind": "dataset",
+      "title": "DeFi Options & DEX Aggregators Volume Benchmark Pack",
+      "category": "DeFi & Trading",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/defi-options-perps-aggregators-pack",
+      "summary": "On-chain options venues and DEX aggregators ranked by 24h, 7d, 30d, and all-time USD trading volume across chains.",
+      "details": [
+        "250 on-chain options and DEX aggregator venues ranked by 30-day volume",
+        "Normalized 24h, 7d, 30d, and cumulative USD volumes with 1d/7d/30d growth rates",
+        "Multi-chain deployment coverage for market-share and routing analytics"
+      ],
+      "file": "defi-options-perps-aggregators-pack.zip",
+      "bytes": 27853,
+      "storage": "kv",
+      "sha256": "aa893e1196702290acef7dcb8062c4c73a6179cc4fae74cacbc950c0116b8256",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/defi-options-perps-aggregators-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/defi-options-perps-aggregators-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "crypto-rwa-oracles-staking-protocols-pack",
+      "kind": "dataset",
+      "title": "Crypto RWA, Oracles & Liquid Staking Protocols Pack",
+      "category": "RWA & Infrastructure",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crypto-rwa-oracles-staking-protocols-pack",
+      "summary": "300 RWA, oracle network, liquid staking, and restaking protocols with TVL/TVS, 1d/7d growth, market cap, and chain coverage.",
+      "details": [
+        "300 protocols across RWA, oracle networks, liquid staking, and restaking",
+        "Includes TVL/TVS in USD, 1-day and 7-day momentum, market cap, and secured protocol counts",
+        "Structured for institutional RWA due diligence, oracle dependency mapping, and staking yield research"
+      ],
+      "file": "crypto-rwa-oracles-staking-protocols-pack.zip",
+      "bytes": 30756,
+      "storage": "kv",
+      "sha256": "49cbafca252289a6585d11ae6f454f4cb2f2e77079bf588968907397e1cd5764",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crypto-rwa-oracles-staking-protocols-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crypto-rwa-oracles-staking-protocols-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "base-solana-arbitrum-top-pools-pack",
+      "kind": "dataset",
+      "title": "Base, Solana & Arbitrum Top DeFi Yield Pools Pack",
+      "category": "DeFi Yields",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/base-solana-arbitrum-top-pools-pack",
+      "summary": "350 highest-TVL DeFi liquidity and lending pools on Base, Solana, and Arbitrum with base vs reward APY and IL risk flags.",
+      "details": [
+        "350 live DeFi pools on Base, Solana, and Arbitrum filtered for $100K+ TVL",
+        "Separates sustainable base APY from token-incentive reward APY plus 30-day APY mean",
+        "Includes stablecoin indicator, impermanent-loss risk flag, and single/multi-asset exposure"
+      ],
+      "file": "base-solana-arbitrum-top-pools-pack.zip",
+      "bytes": 39297,
+      "storage": "kv",
+      "sha256": "683e392e487d275a20422e4fa42bb1859ff708d22323cc3b7ac6dc65695b382b",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/base-solana-arbitrum-top-pools-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/base-solana-arbitrum-top-pools-pack?tx={txHash}&chain={chain}",
+      "rowCount": 350
+    },
+    {
+      "slug": "github-top-security-devsecops-tools-pack",
+      "kind": "dataset",
+      "title": "GitHub Top Security, Audit & DevSecOps Tools Pack",
+      "category": "Security & DevSecOps",
+      "priceUsd": 49,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/github-top-security-devsecops-tools-pack",
+      "summary": "250 top open-source security, smart-contract audit, pentesting, and DevSecOps GitHub repositories with stars, licenses, and activity.",
+      "details": [
+        "250 high-star open-source security, AppSec, pentesting, and DevSecOps repositories",
+        "Includes stars, forks, open issues, primary language, SPDX license, topics, and last push date",
+        "Clean metadata ready for security tooling catalogs, vendor research, and engineering evaluations"
+      ],
+      "file": "github-top-security-devsecops-tools-pack.zip",
+      "bytes": 67172,
+      "storage": "kv",
+      "sha256": "7dc468f42fba1029131c8b4ff7a5386f71d11e8e3eff892b3f11578f42ba3e08",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/github-top-security-devsecops-tools-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/github-top-security-devsecops-tools-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "github-top-rust-go-infra-projects-pack",
+      "kind": "dataset",
+      "title": "GitHub Top Rust & Go Cloud-Native Infrastructure Pack",
+      "category": "Developer Infrastructure",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/github-top-rust-go-infra-projects-pack",
+      "summary": "250 top open-source Rust and Go cloud-native, database, proxy, Kubernetes, and Web3 infrastructure projects on GitHub.",
+      "details": [
+        "250 leading Rust and Go systems and cloud-native infrastructure repositories",
+        "Structured star counts, forks, open issues, licenses, topics, and recent push timestamps",
+        "Ideal for infrastructure technology radar, developer-tools VC sourcing, and stack benchmarking"
+      ],
+      "file": "github-top-rust-go-infra-projects-pack.zip",
+      "bytes": 59197,
+      "storage": "kv",
+      "sha256": "7a051baa5fac12c8d4a696793f4ea16ba375125047c284d4bbc17baefdad006d",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/github-top-rust-go-infra-projects-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/github-top-rust-go-infra-projects-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "crates-io-top-rust-packages-pack",
+      "kind": "dataset",
+      "title": "crates.io Top 300 Rust Ecosystem Packages Pack",
+      "category": "Developer Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/crates-io-top-rust-packages-pack",
+      "summary": "Top 300 Rust crates ranked by cumulative downloads with recent 90-day download velocity, versions, and repository links.",
+      "details": [
+        "300 most-downloaded Rust packages from crates.io with recent download velocity",
+        "Includes latest stable version, release timestamps, repository, homepage, and documentation URLs",
+        "Structured for dependency supply-chain audits, Rust ecosystem analytics, and tooling research"
+      ],
+      "file": "crates-io-top-rust-packages-pack.zip",
+      "bytes": 45456,
+      "storage": "kv",
+      "sha256": "57367b7b19b846a41551910831bbdb61354a886fb788cbb95fbcc218a06824c3",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/crates-io-top-rust-packages-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/crates-io-top-rust-packages-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "huggingface-top-spaces-ai-apps-pack",
+      "kind": "dataset",
+      "title": "Hugging Face Top 300 AI Spaces & Web Apps Pack",
+      "category": "AI & ML Ecosystem",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/huggingface-top-spaces-ai-apps-pack",
+      "summary": "300 most-liked AI web applications and interactive model demos on Hugging Face Spaces with SDK, hardware tier, and tags.",
+      "details": [
+        "300 top AI demos and web apps ranked by community likes on Hugging Face Spaces",
+        "Captures SDK (Gradio, Streamlit, Docker, Static), runtime stage, GPU/CPU hardware tier, and tags",
+        "Ready for AI product discovery, GPU inference demand analysis, and competitive tracking"
+      ],
+      "file": "huggingface-top-spaces-ai-apps-pack.zip",
+      "bytes": 22712,
+      "storage": "kv",
+      "sha256": "82c9fb24e6e11f15c429258ab6a4344ee9ecd7a8751b9935ea4d73f87a0e3375",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/huggingface-top-spaces-ai-apps-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/huggingface-top-spaces-ai-apps-pack?tx={txHash}&chain={chain}",
+      "rowCount": 300
+    },
+    {
+      "slug": "arxiv-latest-ai-agent-papers-pack",
+      "kind": "dataset",
+      "title": "arXiv Latest AI, LLM & Machine Learning Papers Pack",
+      "category": "AI Research",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/arxiv-latest-ai-agent-papers-pack",
+      "summary": "250 latest cs.AI, cs.CL, and cs.LG research preprints from arXiv with normalized metadata, categories, PDF links, and abstracts.",
+      "details": [
+        "250 most recent AI, NLP/LLM, and ML research papers submitted to arXiv",
+        "Structured arXiv ID, title, author count, primary and secondary categories, and direct PDF URLs",
+        "Clean abstracts ready for RAG pipelines, literature reviews, and AI research monitoring"
+      ],
+      "file": "arxiv-latest-ai-agent-papers-pack.zip",
+      "bytes": 114674,
+      "storage": "kv",
+      "sha256": "da6f4d2e2ce4550246bb8509e286c15b2d2deedb7cd2ed45beaa4290ddd83094",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/arxiv-latest-ai-agent-papers-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/arxiv-latest-ai-agent-papers-pack?tx={txHash}&chain={chain}",
+      "rowCount": 250
+    },
+    {
+      "slug": "cve-recent-critical-vulnerabilities-pack",
+      "kind": "dataset",
+      "title": "CISA KEV Recent Critical Exploited Vulnerabilities Pack",
+      "category": "Cybersecurity & Threat Intel",
+      "priceUsd": 59,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/cve-recent-critical-vulnerabilities-pack",
+      "summary": "400 most recent CISA Known Exploited Vulnerabilities (KEV) with CVE IDs, affected vendors, ransomware flags, and remediation due dates.",
+      "details": [
+        "400 latest actively exploited CVEs from the official CISA KEV catalog",
+        "Includes affected vendor, product, CWE IDs, ransomware campaign usage flag, and remediation actions",
+        "Structured for SOC prioritization, patch-management SLAs, and vulnerability risk scoring"
+      ],
+      "file": "cve-recent-critical-vulnerabilities-pack.zip",
+      "bytes": 82347,
+      "storage": "kv",
+      "sha256": "de13cd7462ebd31fae23cae76d8085ddd521cf465848e94445558c307f8a3dd3",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/cve-recent-critical-vulnerabilities-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/cve-recent-critical-vulnerabilities-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "global-public-apis-directory-pack",
+      "kind": "dataset",
+      "title": "Global Public REST & OpenAPI Directory Pack",
+      "category": "Developer APIs",
+      "priceUsd": 29,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/global-public-apis-directory-pack",
+      "summary": "400 recently updated documented public REST and OpenAPI specifications from APIs.guru with providers, categories, and spec URLs.",
+      "details": [
+        "400 documented public REST/OpenAPI APIs sorted by most recent spec update",
+        "Includes provider name, OpenAPI version, taxonomy categories, and direct Swagger/OpenAPI JSON links",
+        "Ready for AI agent tool-generation pipelines, MCP wrapper discovery, and API catalogs"
+      ],
+      "file": "global-public-apis-directory-pack.zip",
+      "bytes": 59163,
+      "storage": "kv",
+      "sha256": "ad277db674dd50a27d77b6be07aef1c39c041bed4ed86441a0cf454e5a05cca4",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/global-public-apis-directory-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/global-public-apis-directory-pack?tx={txHash}&chain={chain}",
+      "rowCount": 400
+    },
+    {
+      "slug": "world-macro-countries-indicators-pack",
+      "kind": "dataset",
+      "title": "World Macro & Country Economic Indicators Pack",
+      "category": "Macro & Economics",
+      "priceUsd": 39,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/world-macro-countries-indicators-pack",
+      "summary": "Latest World Bank macroeconomic indicators for 200+ countries: GDP, GDP per capita, inflation, population, internet penetration, and unemployment.",
+      "details": [
+        "217 sovereign countries and territories ranked by nominal GDP (USD) with aggregates removed",
+        "Combines 6 core World Bank indicators: GDP, GDP per capita, CPI inflation, population, internet %, and unemployment %",
+        "Normalized ISO2/ISO3 codes, region, and income-level classifications for instant BI joins"
+      ],
+      "file": "world-macro-countries-indicators-pack.zip",
+      "bytes": 24398,
+      "storage": "kv",
+      "sha256": "8f0826b00dd33f32b1561eaf113ec58d1cc7675ab390c8295b999aeb9b48fa79",
+      "updatedAt": "2026-12-21",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/world-macro-countries-indicators-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/world-macro-countries-indicators-pack?tx={txHash}&chain={chain}",
+      "rowCount": 217
+    },
+    {
+      "slug": "public-data-tools-bundle",
+      "kind": "script",
+      "title": "Public Data Tools: Python bundle",
+      "category": "Developer Scripts",
+      "priceUsd": 9,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/public-data-tools-bundle",
+      "summary": "Five Python command line tools: YouTube transcripts, Apple App Store reviews, Google Play reviews, Google News headlines and public Telegram channel posts.",
+      "details": [
+        "One command line runner for all five tools",
+        "JSON or CSV output",
+        "Reviewer names are not collected; emails and phone numbers in Telegram posts are masked"
+      ],
+      "file": "public-data-tools-python.zip",
+      "bytes": 16023,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/public-data-tools-bundle",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/public-data-tools-bundle?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.10 or newer, plus the packages in requirements.txt"
+    },
+    {
+      "slug": "ats-jobs-exporter",
+      "kind": "script",
+      "title": "Greenhouse, Lever and Ashby Jobs Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 8,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/ats-jobs-exporter",
+      "summary": "Exports public job postings from company career boards on Greenhouse, Lever and Ashby.",
+      "details": [
+        "Several boards and providers in one run",
+        "Filters by keyword, location, department, remote and date",
+        "Compensation when published, optional plain-text descriptions"
+      ],
+      "file": "ats-jobs-exporter.zip",
+      "bytes": 5592,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/ats-jobs-exporter",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/ats-jobs-exporter?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.9 or newer, standard library only"
+    },
+    {
+      "slug": "steam-game-reviews",
+      "kind": "script",
+      "title": "Steam Game Reviews Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 7,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/steam-game-reviews",
+      "summary": "Downloads public Steam user reviews for any game, by app id, store URL or name, with filters for sort order, positive or negative reviews, language and date.",
+      "details": [
+        "Review text, recommendation, language, dates, helpful votes and playtime",
+        "Summary row with review score and positive/negative totals",
+        "Uses Valve's current public review API",
+        "Includes example output files"
+      ],
+      "file": "steam-game-reviews.zip",
+      "bytes": 15484,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/steam-game-reviews",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/steam-game-reviews?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.10 or newer, standard library only"
+    },
+    {
+      "slug": "substack-posts-exporter",
+      "kind": "script",
+      "title": "Substack Posts Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 7,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/substack-posts-exporter",
+      "summary": "Exports the public post archive of any Substack publication, including custom domains.",
+      "details": [
+        "Sort by newest, top or community",
+        "Keyword, audience and date filters",
+        "Title, subtitle, date, word count, reactions, comments, URL and excerpt"
+      ],
+      "file": "substack-posts-exporter.zip",
+      "bytes": 4741,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/substack-posts-exporter",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/substack-posts-exporter?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.9 or newer, standard library only"
+    },
+    {
+      "slug": "hacker-news-exporter",
+      "kind": "script",
+      "title": "Hacker News Exporter",
+      "category": "Developer Scripts",
+      "priceUsd": 6,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/hacker-news-exporter",
+      "summary": "Exports Hacker News stories, comments, front-page lists and monthly \"Who is hiring?\" job posts.",
+      "details": [
+        "Search with date, points and tag filters",
+        "All comments of a story as a flat list",
+        "Hiring posts with company, remote and visa flags",
+        "Includes example output files"
+      ],
+      "file": "hacker-news-exporter.zip",
+      "bytes": 35503,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/hacker-news-exporter",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/hacker-news-exporter?tx={txHash}&chain={chain}",
+      "requirements": "Python 3.10 or newer, standard library only"
+    }
+  ],
+  "freeTools": [
+    "https://public-data-tools-store.ibrahimates146.workers.dev/free/steam-reviews-lookup",
+    "https://public-data-tools-store.ibrahimates146.workers.dev/free/ats-jobs-lookup",
+    "https://public-data-tools-store.ibrahimates146.workers.dev/free/hn-hiring-search",
+    "https://public-data-tools-store.ibrahimates146.workers.dev/free/domain-security-check",
+    "https://public-data-tools-store.ibrahimates146.workers.dev/free/defi-tvl-lookup"
+  ]
+}
