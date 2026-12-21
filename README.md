@@ -5,7 +5,7 @@ Public catalog index for [Public Data Tools Store](https://public-data-tools-sto
 - Storefront: https://public-data-tools-store.ibrahimates146.workers.dev
 - Machine-readable catalog: https://public-data-tools-store.ibrahimates146.workers.dev/catalog.json (also mirrored in [`catalog.json`](./catalog.json))
 - Trading Intel Hosted MCP: `https://x402-trading-intel.ibrahimates146.workers.dev/mcp` (16 tools, 5 free calls/day per IP)
-- Pro Audit & Enrichment Hosted MCP: `https://x402-pro-audit.ibrahimates146.workers.dev/mcp` (8 tools, 3 free calls/day per IP)
+- Pro Audit & Enrichment Hosted MCP: `https://x402-pro-audit.ibrahimates146.workers.dev/mcp` (4 tools, 3 free calls/day per IP)
 - Payment: Direct USDC or USDT transfer on Base, Arbitrum, Polygon, Optimism, BNB Chain, or Ethereum. Instant delivery after on-chain confirmation; no account or subscription required.
 
 ## Free Keyless Developer Lookup Tools (5)
