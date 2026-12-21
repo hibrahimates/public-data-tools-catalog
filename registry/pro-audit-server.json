@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hibrahimates/pro-audit-mcp",
+  "title": "Pro Audit & Enrichment MCP",
+  "description": "Domain security, deep token audit, company enrichment & x402 endpoint audit via hosted remote MCP.",
+  "repository": {
+    "url": "https://github.com/hibrahimates/public-data-tools-catalog",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://public-data-tools-store.ibrahimates146.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402-pro-audit.ibrahimates146.workers.dev/mcp"
+    }
+  ]
+}
