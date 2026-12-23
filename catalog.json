@@ -1,9 +1,9 @@
 {
   "store": "Public Data Tools",
   "url": "https://public-data-tools-store.ibrahimates146.workers.dev/",
-  "totalProducts": 50,
+  "totalProducts": 55,
   "counts": {
-    "totalProducts": 50,
+    "totalProducts": 55,
     "apiKeyPlans": 7,
     "vaults": 1,
     "datasets": 37,
@@ -2329,6 +2329,101 @@
       "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/hacker-news-exporter",
       "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/hacker-news-exporter?tx={txHash}&chain={chain}",
       "requirements": "Python 3.10 or newer, standard library only"
+    },
+    {
+      "slug": "quick-csv-defi-tvl",
+      "kind": "quick",
+      "title": "Instant Full CSV: Live DeFi Protocols TVL & Chains (Top 150)",
+      "category": "Instant CSV Unlock",
+      "priceUsd": 2,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/quick-csv-defi-tvl",
+      "summary": "Fresh live CSV of up to 150 DeFiLlama protocols with TVL, 1d/7d change, category, chains, and URLs.",
+      "details": [
+        "Generated live from DeFiLlama at download time",
+        "Supports optional ?q= filter (protocol, category, or chain)",
+        "Instant 1-click Base USDC checkout, zero signup"
+      ],
+      "file": "defi-protocols-tvl-live.csv",
+      "bytes": 0,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/quick-csv-defi-tvl",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/quick-csv-defi-tvl?tx={txHash}&chain={chain}"
+    },
+    {
+      "slug": "quick-csv-ats-jobs",
+      "kind": "quick",
+      "title": "Instant Full CSV: Live ATS Open Roles (Greenhouse, Ashby, Lever)",
+      "category": "Instant CSV Unlock",
+      "priceUsd": 2,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/quick-csv-ats-jobs",
+      "summary": "Fresh live CSV of 100+ open engineering & AI roles from Greenhouse, Ashby, and Lever career boards.",
+      "details": [
+        "Generated live from public ATS APIs at download time",
+        "Supports custom ?provider= & ?slug= board parameters",
+        "Clean CSV with title, location, department, updated_at, and URL"
+      ],
+      "file": "ats-jobs-live.csv",
+      "bytes": 0,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/quick-csv-ats-jobs",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/quick-csv-ats-jobs?tx={txHash}&chain={chain}"
+    },
+    {
+      "slug": "quick-csv-steam-reviews",
+      "kind": "quick",
+      "title": "Instant Full CSV: Live Steam Reviews Export (100 Reviews)",
+      "category": "Instant CSV Unlock",
+      "priceUsd": 2,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/quick-csv-steam-reviews",
+      "summary": "Fresh live CSV of up to 100 recent English Steam user reviews with playtime, recommendation, and votes.",
+      "details": [
+        "Generated live from Steam public reviews API",
+        "Supports any Steam App ID via ?app=<appId> (default Hades 1145360)",
+        "Clean UTF-8 CSV ready for pandas, Excel, or LLM analysis"
+      ],
+      "file": "steam-reviews-live.csv",
+      "bytes": 0,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/quick-csv-steam-reviews",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/quick-csv-steam-reviews?tx={txHash}&chain={chain}"
+    },
+    {
+      "slug": "quick-csv-hn-hiring",
+      "kind": "quick",
+      "title": "Instant Full CSV: Live Hacker News Hiring & Dev Posts (100 Rows)",
+      "category": "Instant CSV Unlock",
+      "priceUsd": 2,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/quick-csv-hn-hiring",
+      "summary": "Fresh live CSV of the 100 latest matching Hacker News hiring & developer comments via Algolia.",
+      "details": [
+        "Generated live from Hacker News Algolia API",
+        "Supports custom keyword via ?q=<keyword> (default hiring)",
+        "Clean CSV with date, author, story title, URL, and cleaned text"
+      ],
+      "file": "hn-hiring-live.csv",
+      "bytes": 0,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/quick-csv-hn-hiring",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/quick-csv-hn-hiring?tx={txHash}&chain={chain}"
+    },
+    {
+      "slug": "quick-csv-domain-security",
+      "kind": "quick",
+      "title": "Instant Full CSV: Live Domain Security Audit Report",
+      "category": "Instant CSV Unlock",
+      "priceUsd": 2,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/quick-csv-domain-security",
+      "summary": "Fresh live CSV security audit covering DNSSEC, SPF, DMARC, HTTPS, HSTS, CSP, and security headers.",
+      "details": [
+        "Generated live via DNS-over-HTTPS and HTTPS header inspection",
+        "Supports any domain via ?domain=<host> or 5-domain benchmark set",
+        "Includes 0-100 security score and A-F grade"
+      ],
+      "file": "domain-security-live.csv",
+      "bytes": 0,
+      "storage": "inline",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/quick-csv-domain-security",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/quick-csv-domain-security?tx={txHash}&chain={chain}"
     }
   ],
   "freeTools": [

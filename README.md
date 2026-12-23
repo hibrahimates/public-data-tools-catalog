@@ -1,10 +1,10 @@
 # Public Data Tools Catalog
 
-Public catalog index for [Public Data Tools Store](https://public-data-tools-store.ibrahimates146.workers.dev): 50 products across 37 structured CSV + JSON datasets, 7 prepaid API key + hosted MCP plans, 1 Complete 37-Dataset Vault, 5 developer script packs, and 5 free keyless web lookup tools.
+Public catalog index for [Public Data Tools Store](https://public-data-tools-store.ibrahimates146.workers.dev): 55 products across 37 structured CSV + JSON datasets, 7 prepaid API key + hosted MCP plans, 1 Complete 37-Dataset Vault, 5 developer script packs, 5 instant $2 CSV unlocks, and 5 free keyless web lookup tools.
 
 - Storefront: https://public-data-tools-store.ibrahimates146.workers.dev
 - Machine-readable catalog: https://public-data-tools-store.ibrahimates146.workers.dev/catalog.json (also mirrored in [`catalog.json`](./catalog.json))
-- Trading Intel Hosted MCP: `https://x402-trading-intel.ibrahimates146.workers.dev/mcp` (16 tools, 5 free calls/day per IP)
+- Trading Intel Hosted MCP: `https://x402-trading-intel.ibrahimates146.workers.dev/mcp` (22 tools, 5 free calls/day per IP)
 - Pro Audit & Enrichment Hosted MCP: `https://x402-pro-audit.ibrahimates146.workers.dev/mcp` (4 tools, 3 free calls/day per IP)
 - Payment: Direct USDC or USDT transfer on Base, Arbitrum, Polygon, Optimism, BNB Chain, or Ethereum. Instant delivery after on-chain confirmation; no account or subscription required.
 
@@ -22,13 +22,13 @@ Public catalog index for [Public Data Tools Store](https://public-data-tools-sto
 
 | Plan | Price | Summary |
 | --- | --- | --- |
-| [Prepaid API Key + Hosted MCP: Starter](https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-starter) | $29 | 25,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 90 days. |
-| [Prepaid API Key + Hosted MCP: Pro](https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-pro) | $49 | 75,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 180 days. |
-| [Prepaid API Key + Hosted MCP: Team](https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-team) | $99 | 250,000 live calls across all 16 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 365 days. |
+| [Prepaid API Key + Hosted MCP: Starter](https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-starter) | $29 | 25,000 live calls across all 22 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 90 days. |
+| [Prepaid API Key + Hosted MCP: Pro](https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-pro) | $49 | 75,000 live calls across all 22 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 180 days. |
+| [Prepaid API Key + Hosted MCP: Team](https://public-data-tools-store.ibrahimates146.workers.dev/product/api-key-team) | $99 | 250,000 live calls across all 22 REST endpoints and the Hosted Remote MCP server (/mcp). Valid for 365 days. |
 | [Pro Audit & Enrichment API Key + MCP: Starter](https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-starter) | $39 | 250 live calls across Domain Security Audit, Deep Token Audit, B2B Company Enrichment, and x402 Endpoint Audit (REST + Hosted MCP). Valid for 90 days. |
 | [Pro Audit & Enrichment API Key + MCP: Growth](https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-growth) | $69 | 750 live calls across all 4 Pro Audit & Company Enrichment REST + Hosted MCP endpoints. Valid for 180 days. |
 | [Pro Audit & Enrichment API Key + MCP: Agency](https://public-data-tools-store.ibrahimates146.workers.dev/product/pro-audit-agency) | $99 | 2,000 live calls across all 4 Pro Audit & Company Enrichment REST + Hosted MCP endpoints. Valid for 365 days. |
-| [All-Access API Key + Both Hosted MCP Servers](https://public-data-tools-store.ibrahimates146.workers.dev/product/all-access-api-key) | $99 | 100,000 live calls across BOTH x402-trading-intel (16 public data & crypto endpoints + /mcp) AND x402-pro-audit (4 domain security, token audit & B2B enrichment endpoints + /mcp). Valid for 365 days. |
+| [All-Access API Key + Both Hosted MCP Servers](https://public-data-tools-store.ibrahimates146.workers.dev/product/all-access-api-key) | $99 | 100,000 live calls across BOTH x402-trading-intel (22 public data & crypto endpoints + /mcp) AND x402-pro-audit (4 domain security, token audit & B2B enrichment endpoints + /mcp). Valid for 365 days. |
 
 ## Complete Dataset Vault (1)
 
