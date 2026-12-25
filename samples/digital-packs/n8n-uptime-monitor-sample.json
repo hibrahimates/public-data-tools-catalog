@@ -1,0 +1,171 @@
+{
+  "name": "07 - Website Uptime & SSL Expiry Monitor",
+  "nodes": [
+    {
+      "id": "a2dcbf36-cd6a-454f-a1a1-eeed189113e2",
+      "name": "Every 15 Minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "43648ec5-4a18-4434-917e-81f16a9d2785",
+      "name": "Target URLs List",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const urls = ($env.MONITOR_URLS || 'https://example.com,https://status.github.com').split(',').map(u => u.trim()).filter(Boolean);\nreturn urls.map(url => ({ json: { url } }));"
+      }
+    },
+    {
+      "id": "9f1a2766-80e6-4632-8a58-0d1dc76b8218",
+      "name": "HTTP Health Check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        300
+      ],
+      "parameters": {
+        "url": "={{ $json.url }}",
+        "method": "GET",
+        "options": {
+          "timeout": 10000,
+          "fullResponse": true,
+          "neverError": true
+        }
+      }
+    },
+    {
+      "id": "e1201038-6a1e-41a7-9683-f76cba62c9c0",
+      "name": "Status Not 2xx?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        880,
+        300
+      ],
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "leftValue": "={{ $json.statusCode }}",
+              "rightValue": 300,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7c1c35eb-1a5b-405f-be0a-3ab145364fc1",
+      "name": "Alert Ops Channel",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        300
+      ],
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "={{ 'DOWNTIME ALERT: ' + $('Target URLs List').item.json.url + ' returned HTTP ' + ($json.statusCode || 'TIMEOUT') }}"
+      },
+      "credentials": {
+        "telegramApi": {
+          "id": "CRED_TELEGRAM",
+          "name": "Telegram Bot API"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Every 15 Minutes": {
+      "main": [
+        [
+          {
+            "node": "Target URLs List",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Target URLs List": {
+      "main": [
+        [
+          {
+            "node": "HTTP Health Check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Health Check": {
+      "main": [
+        [
+          {
+            "node": "Status Not 2xx?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Status Not 2xx?": {
+      "main": [
+        [
+          {
+            "node": "Alert Ops Channel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "callerPolicy": "workflowsFromSameOwner",
+    "timezone": "UTC"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "instanceId": "public-data-tools-n8n-starter-pack-v1"
+  },
+  "pinData": {},
+  "versionId": "291b2f52-8a0a-449d-bef4-efac4fbaadb5",
+  "tags": [
+    {
+      "name": "devops"
+    },
+    {
+      "name": "monitoring"
+    },
+    {
+      "name": "uptime"
+    }
+  ]
+}

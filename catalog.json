@@ -1,12 +1,13 @@
 {
   "store": "Public Data Tools",
   "url": "https://public-data-tools-store.ibrahimates146.workers.dev/",
-  "totalProducts": 55,
+  "totalProducts": 59,
   "counts": {
-    "totalProducts": 55,
+    "totalProducts": 59,
     "apiKeyPlans": 7,
     "vaults": 1,
     "datasets": 37,
+    "packs": 4,
     "scripts": 5,
     "freeTools": 5
   },
@@ -2227,6 +2228,94 @@
       "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/world-macro-countries-indicators-pack",
       "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/world-macro-countries-indicators-pack?tx={txHash}&chain={chain}",
       "rowCount": 217
+    },
+    {
+      "slug": "n8n-ai-automation-pack",
+      "kind": "pack",
+      "title": "AI Agent & n8n Automation Starter Pack (10 Workflows)",
+      "category": "Digital Templates & Packs",
+      "priceUsd": 9,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/n8n-ai-automation-pack",
+      "summary": "10 valid, importable n8n JSON workflows for crypto alerts, GitHub AI PR review, RSS briefings, lead enrichment, invoice parsing, uptime monitoring, and Notion summaries.",
+      "details": [
+        "10 production-ready n8n v1 JSON workflows validated for clean import",
+        "Zero hardcoded secrets — configured via standard $env variables and n8n credentials",
+        "Includes README.md with step-by-step import instructions and env var checklist"
+      ],
+      "file": "n8n-ai-automation-pack.zip",
+      "bytes": 17246,
+      "storage": "kv",
+      "sha256": "393cca7c10ac3871f590c98a506c162434c96c9e6c18742026803e64f24272c1",
+      "updatedAt": "2026-12-26",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/n8n-ai-automation-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/n8n-ai-automation-pack?tx={txHash}&chain={chain}",
+      "requirements": "Self-hosted or Cloud n8n (v1.x+)"
+    },
+    {
+      "slug": "home-assistant-smart-home-pack",
+      "kind": "pack",
+      "title": "Home Assistant Smart Home Blueprint Pack (15 Automations)",
+      "category": "Digital Templates & Packs",
+      "priceUsd": 7,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/home-assistant-smart-home-pack",
+      "summary": "15 copy-paste-ready Home Assistant YAML blueprints + Lovelace dashboard for water-leak valve shutoff, radiator energy saving, mold/humidity control, lighting, and security.",
+      "details": [
+        "15 validated Home Assistant YAML automation blueprints with UI entity selectors",
+        "Covers water-leak valve shutoff, window-open heating pause, mold exhaust fan, night motion lighting, appliance done alerts, and smoke/CO emergency",
+        "Includes a ready-to-paste Lovelace dashboard YAML starter and installation guide"
+      ],
+      "file": "home-assistant-smart-home-pack.zip",
+      "bytes": 10275,
+      "storage": "kv",
+      "sha256": "0497035a97b134a690758a52d6db06d7f2989de398c5e0e6844aed7a038fc0cd",
+      "updatedAt": "2026-12-26",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/home-assistant-smart-home-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/home-assistant-smart-home-pack?tx={txHash}&chain={chain}",
+      "requirements": "Home Assistant Core / OS (2024.x–2026.x)"
+    },
+    {
+      "slug": "printable-string-art-patterns",
+      "kind": "pack",
+      "title": "Printable String Art (Filografi) Pattern Pack — 12 Geometric Templates",
+      "category": "Digital Templates & Packs",
+      "priceUsd": 6,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/printable-string-art-patterns",
+      "summary": "12 mathematically generated, print-ready A4 PDF and lossless SVG string-art (filografi) nail templates with numbered nail dots, 5 cm scale bar, and thread sequences.",
+      "details": [
+        "24 vector files total: 12 print-ready A4 PDFs + 12 scalable SVG templates",
+        "Every sheet features numbered nail dots, geometric preview, board size guide (20x20 / 30x30 cm), and 5.0 cm print-scale verification bar",
+        "Includes exact numbered nail-to-nail thread sequence (e.g. 1->2, 2->4...) and crafting tips"
+      ],
+      "file": "printable-string-art-patterns.zip",
+      "bytes": 66096,
+      "storage": "kv",
+      "sha256": "d9fd0c5fe33e2418f7bcbcb37f47edc403c08de0e2a3a591db61ed757f8d02e9",
+      "updatedAt": "2026-12-26",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/printable-string-art-patterns",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/printable-string-art-patterns?tx={txHash}&chain={chain}",
+      "requirements": "Any PDF viewer / A4 printer (optional Inkscape/Illustrator for custom SVG sizing)"
+    },
+    {
+      "slug": "civil-engineering-excel-pack",
+      "kind": "pack",
+      "title": "Civil Engineering & Construction Estimation Excel Pack (5 Workbooks)",
+      "category": "Digital Templates & Packs",
+      "priceUsd": 12,
+      "productUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/product/civil-engineering-excel-pack",
+      "summary": "5 formatted, formula-driven .xlsx workbooks (243 verified formulas) for BOQ/Metraj cost estimating, concrete/rebar/formwork takeoffs, S-curve cashflow, subcontractor hakedis, and site logs.",
+      "details": [
+        "5 ready-to-use Excel (.xlsx) workbooks with 243 live SUM, SUMIF, IF, and ROUND formulas",
+        "Yellow-highlighted sample input cells let you plug in your project quantities and unit rates immediately",
+        "Compatible with Microsoft Excel, Google Sheets, and LibreOffice Calc"
+      ],
+      "file": "civil-engineering-excel-pack.zip",
+      "bytes": 33442,
+      "storage": "kv",
+      "sha256": "c7d8391d18ca55d28114860e5e67a978bb67cb3da6091c635595b335b48dd140",
+      "updatedAt": "2026-12-26",
+      "previewUrl": "https://public-data-tools-store.ibrahimates146.workers.dev/api/preview/civil-engineering-excel-pack",
+      "downloadUrlTemplate": "https://public-data-tools-store.ibrahimates146.workers.dev/download/civil-engineering-excel-pack?tx={txHash}&chain={chain}",
+      "requirements": "Microsoft Excel, Google Sheets, or LibreOffice Calc"
     },
     {
       "slug": "public-data-tools-bundle",

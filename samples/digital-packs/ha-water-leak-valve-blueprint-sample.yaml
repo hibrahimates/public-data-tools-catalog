@@ -1,0 +1,40 @@
+blueprint:
+  name: 01 - Water Leak Instant Main Valve Shutoff & Critical Alert
+  description: Closes the main smart water valve immediately and pushes a high-priority
+    alert when any moisture sensor triggers.
+  domain: automation
+  input:
+    leak_sensor:
+      name: Water Leak Sensor
+      selector:
+        entity:
+          domain: binary_sensor
+          device_class: moisture
+    main_valve:
+      name: Main Water Shutoff Valve
+      selector:
+        entity:
+          domain:
+          - valve
+          - switch
+    notify_service:
+      name: Notification Service
+      default: notify.notify
+      selector:
+        text: {}
+mode: single
+trigger:
+- platform: state
+  entity_id: !input leak_sensor
+  to: 'on'
+action:
+- service: homeassistant.turn_off
+  target:
+    entity_id: !input main_valve
+- service: !input notify_service
+  data:
+    title: WATER LEAK DETECTED
+    message: Main water valve closed automatically. Inspect the leak sensor immediately.
+    data:
+      priority: high
+      ttl: 0

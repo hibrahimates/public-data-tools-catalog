@@ -1,12 +1,23 @@
 # Public Data Tools Catalog
 
-Public catalog index for [Public Data Tools Store](https://public-data-tools-store.ibrahimates146.workers.dev): 55 products across 37 structured CSV + JSON datasets, 7 prepaid API key + hosted MCP plans, 1 Complete 37-Dataset Vault, 5 developer script packs, 5 instant $2 CSV unlocks, and 5 free keyless web lookup tools.
+Public catalog index for [Public Data Tools Store](https://public-data-tools-store.ibrahimates146.workers.dev): 59 products across 4 digital template & automation packs, 37 structured CSV + JSON datasets, 7 prepaid API key + hosted MCP plans, 1 Complete 37-Dataset Vault, 5 developer script packs, 5 instant $2 CSV unlocks, and 5 free keyless web lookup tools.
 
 - Storefront: https://public-data-tools-store.ibrahimates146.workers.dev
 - Machine-readable catalog: https://public-data-tools-store.ibrahimates146.workers.dev/catalog.json (also mirrored in [`catalog.json`](./catalog.json))
 - Trading Intel Hosted MCP: `https://x402-trading-intel.ibrahimates146.workers.dev/mcp` (22 tools, 5 free calls/day per IP)
 - Pro Audit & Enrichment Hosted MCP: `https://x402-pro-audit.ibrahimates146.workers.dev/mcp` (4 tools, 3 free calls/day per IP)
 - Payment: Direct USDC or USDT transfer on Base, Arbitrum, Polygon, Optimism, BNB Chain, or Ethereum. Instant delivery after on-chain confirmation; no account or subscription required.
+
+## Ready-to-Use Digital Templates & Automation Packs (4)
+
+Instant-download niche digital packs with zero subscriptions and direct USDC/USDT checkout (Base, Arbitrum, Polygon, Optimism, BNB Chain, Ethereum):
+
+| Pack | Price | Free Sample Preview | What's Inside |
+| --- | --- | --- | --- |
+| [AI Agent & n8n Automation Starter Pack (10 Workflows)](https://public-data-tools-store.ibrahimates146.workers.dev/product/n8n-ai-automation-pack) | $9 USDC | [Uptime Monitor JSON](samples/digital-packs/n8n-uptime-monitor-sample.json) | 10 validated n8n v1 JSON workflows (crypto alerts, GitHub AI PR review, RSS digest, CRM enrichment, PDF invoice parser, Notion summarizer) + README |
+| [Home Assistant Smart Home Blueprint Pack (15 Automations)](https://public-data-tools-store.ibrahimates146.workers.dev/product/home-assistant-smart-home-pack) | $7 USDC | [Water Leak Shutoff YAML](samples/digital-packs/ha-water-leak-valve-blueprint-sample.yaml) | 15 validated Home Assistant YAML blueprints with UI selectors + Lovelace dashboard YAML starter |
+| [Printable String Art (Filografi) Pattern Pack — 12 Geometric Templates](https://public-data-tools-store.ibrahimates146.workers.dev/product/printable-string-art-patterns) | $6 USDC | [36-Nail Cardioid SVG](samples/digital-packs/string-art-36-nail-cardioid-sample.svg) | 12 print-ready A4 PDFs + 12 scalable SVGs with numbered nail dots, 5 cm scale bar, and thread sequences |
+| [Civil Engineering & Construction Estimation Excel Pack (5 Workbooks)](https://public-data-tools-store.ibrahimates146.workers.dev/product/civil-engineering-excel-pack) | $12 USDC | [Workbook & Formula Preview](samples/digital-packs/civil-boq-formula-preview.md) | 5 formatted `.xlsx` workbooks (243 live formulas): BOQ/Metraj, Concrete/Rebar/Formwork, S-Curve Cashflow, Hakedis Billing, Site Daily Log |
 
 ## Free Keyless Developer Lookup Tools (5)
 
